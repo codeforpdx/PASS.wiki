@@ -18,6 +18,7 @@ Solid Pods support three different ACL modes that allow users to control the lev
 1.  `Read`: Allows agents to read the contents of a resource.
 2.  `Write`: Allows agents to modify the contents of a resource.
 3.  `Append`: Allows agents to add new data to a resource without modifying existing data.
+4.  `Control`: Allows full control over the data and acl file.
 
 ### Specifying Access Control
 
