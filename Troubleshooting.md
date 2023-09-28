@@ -2,9 +2,9 @@
 
 ### Troubleshooting
 
-- Users
+- #### Users
 
-- Developers
+- #### Developers
 
 ### Error messages and their meanings
 
