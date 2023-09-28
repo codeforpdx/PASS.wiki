@@ -1,19 +1,19 @@
-- ### [Introduction](./Introduction.md)
+- ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
   - Overview of the project
   - Glossary of terms
   - Project goals and objectives
   - Product explanation
   - Brief history and context
   - MVP outline
-- ### [Getting Started](./Getting%20Started.md)
+- ### [Getting Started](https://github.com/codeforpdx/PASS/wiki/Getting%20Started)
   - Installation instructions
   - Configuration steps
   - Dependencies and prerequisites
   - Quick start guide
-- ### [Usage](./Usage.md)
+- ### [Usage](https://github.com/codeforpdx/PASS/wiki/Usage)
   - Workflows and how to use the software
   - User guides and manuals
-- ### [API Documentation (Inrupt)](./API%20Documentation.md)
+- ### [API Documentation (Inrupt)](https://github.com/codeforpdx/PASS/wiki/API%20Documentation)
   - Detailed documentation of any APIs used by the software
   - Authentication and authorization mechanisms
 - ### [Architecture](https://github.com/codeforpdx/PASS/wiki/Architecture)
@@ -24,35 +24,35 @@
   - How different components interact
   - Data flow within the system
   - Product tech stack
-- ### [UX](./UX.md)
+- ### [UX](https://github.com/codeforpdx/PASS/wiki/UX)
   - (To be composed by the UX team)
-- ### [Development](./Development.md)
+- ### [Development](https://github.com/codeforpdx/PASS/wiki/Development)
   - Setting up a development environment
   - Contribution guidelines
   - Coding standards and style guides
   - How to submit bug reports and feature requests
   - How to create a pull request
   - Continuous integration and testing procedures
-- ### [SOLID Data Schema](./SOLID%20Data%20Schema.md)
+- ### [SOLID Data Schema](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema)
   - Description of the database structure
   - Data dictionary (explanation of fields)
-- ### [Testing](./Testing.md,)
+- ### [Testing](https://github.com/codeforpdx/PASS/wiki/Testing)
   - Unit testing
   - Test plans and strategies
   - Test cases and scenarios
   - Test data and expected results
   - Automated testing tools and scripts
-- ### [Release Management](./Release%20Management.md)
+- ### [Release Management](https://github.com/codeforpdx/PASS/wiki/Release%20Management)
   - Version history and release notes
   - Changelog format for each release
-- ### [Troubleshooting](./Troubleshooting.md)
+- ### [Troubleshooting](https://github.com/codeforpdx/PASS/wiki/Troubleshooting)
   - Troubleshooting
     - Users
     - Developers
   - Error messages and their meanings
   - How to report bugs or issues
-- ### [Community and Support](./Community%20and%20Support.md)
+- ### [Community and Support](https://github.com/codeforpdx/PASS/wiki/Community%20and%20Support)
   - Links to community forums or chat channels
-- ### [Legal and Licensing](./Legal%20and%20Licensing.md)
-- ### [References](./References.md)
+- ### [Legal and Licensing](https://github.com/codeforpdx/PASS/wiki/Legal%20and%20Licensing)
+- ### [References](https://github.com/codeforpdx/PASS/wiki/References)
 
