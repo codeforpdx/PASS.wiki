@@ -1,22 +1,22 @@
-- ### [Introduction](#introduction)
+- ### [Introduction](./Introduction.md)
   - Overview of the project
   - Glossary of terms
   - Project goals and objectives
   - Product explanation
   - Brief history and context
   - MVP outline
-- ### [Getting Started](#getting-started)
+- ### [Getting Started](./Getting%20Started.md)
   - Installation instructions
   - Configuration steps
   - Dependencies and prerequisites
   - Quick start guide
-- ### [Usage](#usage)
+- ### [Usage](./Usage.md)
   - Workflows and how to use the software
   - User guides and manuals
-- ### [API Documentation (Inrupt)](#api-documentation-inrupt)
+- ### [API Documentation (Inrupt)](./API%20Documentation.md)
   - Detailed documentation of any APIs used by the software
   - Authentication and authorization mechanisms
-- ### [Architecture](#architecture)
+- ### [Architecture](./Architecture.md)
   - High-level architectural overview
   - Feature Technical Documents
   - Description of key architectural components
@@ -24,35 +24,35 @@
   - How different components interact
   - Data flow within the system
   - Product tech stack
-- ### [UX](#ux)
+- ### [UX](./UX.md)
   - (To be composed by the UX team)
-- ### [Development](#development)
+- ### [Development](./Development.md)
   - Setting up a development environment
   - Contribution guidelines
   - Coding standards and style guides
   - How to submit bug reports and feature requests
   - How to create a pull request
   - Continuous integration and testing procedures
-- ### [SOLID Data Schema](#solid-data-schema)
+- ### [SOLID Data Schema](./SOLID%20Data%20Schema.md)
   - Description of the database structure
   - Data dictionary (explanation of fields)
-- ### [Testing](#testing)
+- ### [Testing](./Testing.md,)
   - Unit testing
   - Test plans and strategies
   - Test cases and scenarios
   - Test data and expected results
   - Automated testing tools and scripts
-- ### [Release Management](#release-management)
+- ### [Release Management](./Release%20Management.md)
   - Version history and release notes
   - Changelog format for each release
-- ### [Troubleshooting](#troubleshooting)
+- ### [Troubleshooting](./Troubleshooting.md)
   - Troubleshooting
     - Users
     - Developers
   - Error messages and their meanings
   - How to report bugs or issues
-- ### [Community and Support](#community-and-support)
+- ### [Community and Support](./Community%20and%20Support.md)
   - Links to community forums or chat channels
-- ### [Legal and Licensing](#legal-and-licensing)
-- ### [References](#references)
+- ### [Legal and Licensing](./Legal%20and%20Licensing.md)
+- ### [References](./References.md)
 
