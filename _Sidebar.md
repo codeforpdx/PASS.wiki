@@ -16,7 +16,7 @@
 - ### [API Documentation (Inrupt)](./API%20Documentation.md)
   - Detailed documentation of any APIs used by the software
   - Authentication and authorization mechanisms
-- ### [Architecture](#https://github.com/codeforpdx/PASS/wiki/Architecture)
+- ### [Architecture](https://github.com/codeforpdx/PASS/wiki/Architecture)
   - High-level architectural overview
   - Feature Technical Documents
   - Description of key architectural components
