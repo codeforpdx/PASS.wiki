@@ -2,6 +2,9 @@
 
 ### Links to community forums or chat channels
 
+[CODE PDX](https://www.codeforpdx.org/)
+- Organization's main website
+
 [Google Meet](https://meet.google.com/)
 - Used for meetings
 
