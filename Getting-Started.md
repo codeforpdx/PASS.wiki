@@ -75,9 +75,9 @@ PASS can connect to any solid-spec compliant pod server. However, for testing, i
 
 2. Launch the development podserver with:
    
-```
-npm run podserver
-``` 
+   ```
+   npm run podserver
+   ``` 
 
    This will launch the pod server. The server will begin listening on `http://localhost:3000` and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
 
