@@ -8,8 +8,8 @@ PASS currently requires Node version 16 or higher and npm for our package manage
 
 1. Download NVM for your system.
 
-   - For Mac, Linux, and other POSIX users: https://github.com/nvm-sh/nvm
-   - For Windows users: https://github.com/coreybutler/nvm-windows
+   * For Mac, Linux, and other POSIX users: https://github.com/nvm-sh/nvm
+   * For Windows users: https://github.com/coreybutler/nvm-windows
 
 2. Install node version 16:
 
