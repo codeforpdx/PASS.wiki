@@ -54,7 +54,7 @@ PASS currently requires Node version 16 or higher and npm for our package manage
    npm run dev
    ```
 
-4. PASS should launch at `http://localhost:5173`. You can now visit that URL and sign into a pod hosted at the OIDC provider of your choice.
+4. PASS should launch at [http://localhost:5173](http://localhost:5173). You can now visit that URL and sign into a pod hosted at the OIDC provider of your choice.
 
 ### Configuration steps
 
