@@ -26,8 +26,8 @@ PASS currently requires Node version 16 or higher and npm for our package manage
 4. Check that Node and npm are set up:
 
    ```
-   node -v
-   npm -v
+   node -v
+   npm -v
    ```
 
    If either of those commands error, Node has not been installed correctly.
