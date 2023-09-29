@@ -1,6 +1,32 @@
 # Architecture
 
+Background: Applying for social care requires a significant amount of personal documentation. 
+For those experiencing housing insecurity it is impractical to maintain these documents and facilitate a means of transferring them to case workers.
+The design of PASS aims lower this barrier to aide. 
+PASS is built as a decentralized platform using SOLID to offer full user control, data portability, and interoperability.
+
+---
+
 ###  High-level architectural overview
+
+Solid is composed of the following key components:
+
+- Pod: A Pod is a personal data store that is owned and controlled by the user. It can be hosted by the user themselves, or by a Pod provider of choice.
+- Pod Provider: A Pod Provider is an entity that provides the infrastructure and services needed to host Pods.
+- Resource Server: The Resource Server is the component that stores and manages the data in a Pod. It is responsible for providing access to the data to authorized users and applications.
+- Identity Provider: The Identity Provider is the component that authenticates users and provides them with access to their Pods.
+- Linked Data: Solid Pods use linked data to represent and store data. Linked data is a way of representing data on the web such that it can be easily linked to other data.
+
+Interacting with a solid pod includes the following steps:
+- The user authenticates with an Identity Provider and receives a WebID, which is a unique identifier for the user.
+- The user selects a Pod Provider and creates a Pod.
+- The user's WebID is associated with the Pod, and the user is granted access to the Pod.
+- The user can then store and manage data in the Pod.
+- Applications can request access to the data in the Pod with the user's consent.
+- The Identity Provider authorizes or denies the access request.
+- If the access request is authorized, the application is granted access to the data in the Pod.
+
+---
 
 ###  Feature Technical Documents
 
