@@ -8,3 +8,7 @@
 [Discord](https://discord.com/)
 - Used for text and voice communication
   - [Join our Discord link](https://discord.gg/x6b573et)
+  - [Main PASS channel](https://discord.com/channels/1068260532806766733/1075285803137257544)
+
+[CODE PDX LinkedIn page](https://www.linkedin.com/company/code-pdx/)
+- Used for main social media page
