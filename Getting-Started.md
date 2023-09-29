@@ -79,11 +79,9 @@ PASS can connect to any solid-spec compliant pod server. However, for testing, i
    npm run podserver
    ``` 
 
-   This will launch the pod server. The server will begin listening on `http://localhost:3000` and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
+This will launch the pod server. The server will begin listening on [http://localhost:3000](http://localhost:3000) and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
 
-3. Open a browser and navigate to `http://localhost:3000`. You should encounter a screen asking you to set up the server and create an account. Create your first account, and your server will be ready for development.
-
-4. Launch PASS with `npm run dev`. Click the `Login` button on the home page. If everything has been set up right, you should be redirected to your local pod server to finish login.
+3. Open a browser and navigate to [http://localhost:3000](http://localhost:3000). You should encounter a screen asking you to set up the server and create an account. Create your first account, and your server will be ready for development.
 
 Note: The `npm run podserver` command will launch a server that stores documents on your local file system. If you don't want to store documents and want all server data to be deleted on shutdown, you can run `npm run podserver:temp`
 
@@ -99,6 +97,8 @@ Note: The `npm run podserver` command will launch a server that stores documents
    ```
 
 3. PASS should launch at `http://localhost:5173`. You can now visit that URL and sign into a pod hosted at the OIDC provider of your choice.
+
+4. Click the `Login` button on the home page. If everything has been set up right, you should be redirected to your local pod server.
 
 ### Troubleshooting Installation
 
