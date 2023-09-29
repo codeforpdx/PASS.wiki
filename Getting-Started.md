@@ -1,6 +1,6 @@
 # Getting Started
 
-##Installation Instructions
+## Installation Instructions
 
 ### Prerequisites
 
@@ -34,7 +34,7 @@ PASS currently requires Node version 16 or higher and npm for our package manage
 
    If either of those commands error, Node has not been installed correctly.
 
-### Clone Remote Repository and Install Dependencies
+### Clone Repository and Install Dependencies
 
 1. Clone the git repository:
 
