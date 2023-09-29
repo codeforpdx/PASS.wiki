@@ -27,6 +27,8 @@ PASS currently requires Node version 16 or higher and npm for our package manage
 
    ```
    node -v
+   ```
+   ```
    npm -v
    ```
 
