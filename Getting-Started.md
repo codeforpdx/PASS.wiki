@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation Instructions
 
 ### Prerequisites
@@ -93,6 +91,6 @@ Note: The `npm run podserver` command will launch a server that stores documents
 
 4. Click the `Login` button on the home page. You should be redirected to your local pod server if everything has been set up correctly.
 
-### Quick start guide
+<!-- ### Quick start guide -->
 
 **[⬆️ Back to Top](#getting-started)**
