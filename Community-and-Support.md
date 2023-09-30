@@ -1,3 +1,5 @@
+<a id="#"> </a>
+
 ### Links to community forums or chat channels
 
 replace me: this section for resources/forums where contributors can reach out to the solid or pass community to get answers to their questions.
@@ -15,3 +17,5 @@ replace me: this section for resources/forums where contributors can reach out t
 
 [CODE PDX LinkedIn page](https://www.linkedin.com/company/code-pdx/)
 - Used for main social media page
+
+[Top of page ⬆️](#)

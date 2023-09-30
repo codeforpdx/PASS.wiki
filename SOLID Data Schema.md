@@ -1,3 +1,5 @@
+<a id="#"> </a>
+
 ## Description of the database structure
 
 -  How Access Control Lists (ACL) work for Solid Pods
@@ -29,3 +31,5 @@ Access control for a resource in a Solid Pod is specified using an `.acl` file t
 Access Control Lists (ACLs) are an important aspect of managing access to resources in Solid Pods. ACLs allow users to specify who can access their data and what actions they can perform on that data. By understanding how ACLs work in Solid Pods, users can ensure that their data is kept safe and secure.
 
 ## Data dictionary (explanation of fields)
+
+[Top of page ⬆️](#)

@@ -1,3 +1,5 @@
+<a id="#"> </a>
+
 ### Setting up a development environment
 
 1. Clone repo to the local environment in your IDE of choice. If you are new to Git/GitHub, check out [this article](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github) for a broad overview.
@@ -106,4 +108,4 @@ If you are new to GitHub and/or the team, feel free to make your first pull requ
   - To run a single test `npm run test "<filename>.test.js"` 
     > Example: `npm run test "navBar.test.js"`
 
-**[⬆️ Back to Top](#development)**
+[Top of page ⬆️](#)

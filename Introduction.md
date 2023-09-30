@@ -1,3 +1,5 @@
+<a id="#"> </a>
+
 ### Overview of the project
 
 ### Glossary of terms
@@ -14,3 +16,5 @@ replace me: context of how our product achieves its goals https://docs.google.co
 replace me: current solutions available, history of the project to date and involvement in community.
 
 ### MVP outline
+
+[Top of page ⬆️](#)
