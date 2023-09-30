@@ -1,7 +1,6 @@
 <a id="#"> </a>
 
-
-Welcome to the PASS wiki!
+Welcome to the PASS wiki! The single source of truth for all information regarding the PASS project. This content was written by several CODE PDX volunteers.
 
 🚧UNDER CONSTRUCTION🚧
 
