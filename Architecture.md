@@ -1,5 +1,3 @@
-# Architecture
-
 Background: Applying for social care requires a significant amount of personal documentation. 
 For those experiencing housing insecurity it is impractical to maintain these documents and facilitate a means of transferring them to case workers.
 The design of PASS aims lower this barrier to aide. 

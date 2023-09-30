@@ -1,5 +1,3 @@
-# SOLID Data Schema
-
 ## Description of the database structure
 
 -  How Access Control Lists (ACL) work for Solid Pods

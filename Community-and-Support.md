@@ -1,6 +1,6 @@
-# Community and Support
-
 ### Links to community forums or chat channels
+
+replace me: this section for resources/forums where contributors can reach out to the solid or pass community to get answers to their questions.
 
 [CODE PDX](https://www.codeforpdx.org/)
 - Organization's main website

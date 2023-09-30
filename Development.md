@@ -1,5 +1,3 @@
-# Development
-
 ### Setting up a development environment
 
 1. Clone repo to the local environment in your IDE of choice. If you are new to Git/GitHub, check out [this article](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github) for a broad overview.
