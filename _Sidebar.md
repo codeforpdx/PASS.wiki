@@ -24,7 +24,7 @@
 
 - ### [API Documentation (Inrupt)](https://github.com/codeforpdx/PASS/wiki/API%20Documentation)
 
-  - [Detailed documentation of any APIs used by the software](https://github.com/codeforpdx/PASS/wiki/API%20Documentation#detailed-documentation-of-any-apis-used-by-the-software)
+  - [Detailed documentation of any APIs used by PASS](https://github.com/codeforpdx/PASS/wiki/API%20Documentation#detailed-documentation-of-any-apis-used-by-PASS)
   - [Authentication and authorization mechanisms](https://github.com/codeforpdx/PASS/wiki/API%20Documentation#authentication-and-authorization-mechanisms)
 
 - ### [Architecture](https://github.com/codeforpdx/PASS/wiki/Architecture)
@@ -53,7 +53,11 @@
 - ### [SOLID Data Schema](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema)
 
   - [Description of the database structure](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#description-of-the-database-structure)
-  - [Data dictionary (explanation of fields)](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#data-dictionary-explanation-of-fields)
+  - [What are Access Control Lists (ACLs)?](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#what-are-access-control-lists-acls)
+  - [Understanding ACL Modes](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#understanding-acl-modes)
+  - [Specifying Access Control](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#specifying-access-control)
+  - [Additional SOLID Resources](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#additional-solid-resources)
+  - [Conclusion](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#conclusion)
 
 - ### [Testing](https://github.com/codeforpdx/PASS/wiki/Testing)
 

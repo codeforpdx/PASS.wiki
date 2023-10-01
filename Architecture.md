@@ -61,6 +61,8 @@ Interacting with a solid pod includes the following steps:
 
 ###  Diagrams (system architecture, component diagrams)
 
+- [SOLID interoperability panel agent registry](https://solid.github.io/data-interoperability-panel/specification/#access-authorization%E2%91%A0)
+- 
 ###  How different components interact
 
 ###  Data flow within the system
@@ -68,6 +70,8 @@ Interacting with a solid pod includes the following steps:
 ---
 
 ### Product Tech Stack
+
+![tech stack](https://drive.google.com/uc?id=1Vkn9hGlSyv6Y9tY_R6SfEGoj5MJTGDDy)
 
 #### Front End:
 - [React.js](https://react.dev/)
@@ -87,6 +91,7 @@ Interacting with a solid pod includes the following steps:
   - Used for the server
 - [SOLID](https://solidproject.org)
   - Used for the decentralized database
+  - [Getting started as a Solid Developer](https://solidproject.org/developers/tutorials/getting-started)
 - [Inrupt](https://inrupt.com/)
   - Used for APIs to interact with SOLID data 
 

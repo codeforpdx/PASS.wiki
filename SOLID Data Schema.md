@@ -27,10 +27,13 @@ Access control for a resource in a Solid Pod is specified using an `.acl` file t
 
 ![Inbox ACL example](https://drive.google.com/uc?id=1HMUZqoe2GXr-KFyb2o9b4EMiKThxdQ0O)
 
+### Additional SOLID Resources
+
+- [SOLID interoperability panel agent registry](https://solid.github.io/data-interoperability-panel/specification/#access-authorization%E2%91%A0)
+- [W3C RDF triple language](https://www.w3.org/TR/turtle/)
+
 ### Conclusion
 
 Access Control Lists (ACLs) are an important aspect of managing access to resources in Solid Pods. ACLs allow users to specify who can access their data and what actions they can perform on that data. By understanding how ACLs work in Solid Pods, users can ensure that their data is kept safe and secure.
-
-## Data dictionary (explanation of fields)
 
 [Top of page ⬆️](#)

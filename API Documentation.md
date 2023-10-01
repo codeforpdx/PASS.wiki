@@ -1,6 +1,6 @@
 <a id="#"> </a>
 
-### Detailed documentation of any APIs used by the software
+### Detailed documentation of any APIs used by PASS
 
 replace me: this section for documenting any PASS specific API's used in the project. this can include libraries and specific inrupt functionality.
 
@@ -8,6 +8,8 @@ ___
 
 #### Inrupt Api's
 
+- [Inrupt Javascript Client Libraries](https://docs.inrupt.com/developer-tools/javascript/client-libraries/)
+- [Inrupt Access Requests & Grants](https://docs.inrupt.com/ess/latest/security/access-requests-grants/)
 ___
 
 #### ZXing Barcode Scanner
