@@ -4,12 +4,13 @@
 
 -  How Access Control Lists (ACL) work for Solid Pods
 
-Access control is used in managing Solid Pods as it allows users to control who can access and modify their data. Solid Pods use ACLs to manage access to resources stored within them.
+Access control is used to allow users to control who can access and modify their data. Solid Pods use ACLs to manage access at the resource level within them.
 
 ### What are Access Control Lists (ACLs)?
 
 ACLs are a way of specifying who can access a resource and what actions they can perform on that resource. In Solid Pods, ACLs are represented as files that contain a list of agents and their corresponding permissions for a specific resource. They can be located at https://ACCOUNTNAME.PROVIDERURL/DIRECTORY/.acl -- replacing ACCOUNTNAME with your account name, PROVIDERURL with the host url and DIRECTORY with the directory the ACL is responsible for.
 Example: https://testorg.solidcommunity.net/inbox/.acl
+<img src="https://drive.google.com/uc?id=1SgkCCstkTmj3B7S9ok4OLC9lmssZYTe_" width="700"/>
 
 ### Understanding ACL Modes
 
