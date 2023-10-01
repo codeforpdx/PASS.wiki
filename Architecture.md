@@ -61,8 +61,6 @@ Interacting with a solid pod includes the following steps:
 
 ###  Diagrams (system architecture, component diagrams)
 
-- [SOLID interoperability panel agent registry](https://solid.github.io/data-interoperability-panel/specification/#access-authorization%E2%91%A0)
-- 
 ###  How different components interact
 
 ###  Data flow within the system
