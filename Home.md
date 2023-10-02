@@ -14,6 +14,18 @@
     display: none;
   }
 </style>
+<script>
+  const colorMode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+
+  if (colorMode === 'dark') {
+    document.getElementById('light-image').style.display = 'none';
+    document.getElementById('dark-image').style.display = 'block';
+  } else {
+    document.getElementById('light-image').style.display = 'block';
+    document.getElementById('dark-image').style.display = 'none';
+  }
+</script>
+
 
 
 
