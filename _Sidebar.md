@@ -11,13 +11,11 @@
 
   - [Installation instructions](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#installation-instructions)
   - [Configuration steps](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#configuration-steps)
-  - [Dependencies and prerequisites](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#dependencies-and-prerequisites)
   <!-- - [Quick start guide](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#quick-start-guide) -->
 
 - ### [Usage](https://github.com/codeforpdx/PASS/wiki/Usage)
 
   - [Workflows and how to use the software](https://github.com/codeforpdx/PASS/wiki/Usage#workflows-and-how-to-use-the-software)
-  - [User guides and manuals](https://github.com/codeforpdx/PASS/wiki/Usage#user-guides-and-manuals)
 
 - ### [API Documentation (Inrupt)](https://github.com/codeforpdx/PASS/wiki/API%20Documentation)
 

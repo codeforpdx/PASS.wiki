@@ -90,8 +90,4 @@ ___
  5. Click on “Search Pod” (link to document container url will appear below “Get Document” button)
 ___
 
-### User guides and manuals
-
-replace me: any additional info a user will need to successfully use PASS/this section to possibly be removed. 
-
 [Top of page ⬆️](#)
