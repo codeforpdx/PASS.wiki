@@ -13,10 +13,6 @@
   - [Configuration steps](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#configuration-steps)
   <!-- - [Quick start guide](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#quick-start-guide) -->
 
-- ### [Usage](https://github.com/codeforpdx/PASS/wiki/Usage)
-
-  - [Workflows and how to use the software](https://github.com/codeforpdx/PASS/wiki/Usage#workflows-and-how-to-use-the-software)
-
 - ### [API Documentation (Inrupt)](https://github.com/codeforpdx/PASS/wiki/API%20Documentation)
 
   - [Detailed documentation of any APIs used by PASS](https://github.com/codeforpdx/PASS/wiki/API%20Documentation#detailed-documentation-of-any-apis-used-by-PASS)
@@ -28,6 +24,7 @@
   - [Feature Technical Documents](https://github.com/codeforpdx/PASS/wiki/Architecture#feature-technical-documents)
   - [Diagrams (system architecture, component diagrams)](https://github.com/codeforpdx/PASS/wiki/Architecture#diagrams-system-architecture-component-diagrams)
   - [Product tech stack](https://github.com/codeforpdx/PASS/wiki/Architecture#product-tech-stack)
+  - [User workflows](https://github.com/codeforpdx/PASS/wiki/Architecture#user-workflows)
 
 - ### [UX](https://github.com/codeforpdx/PASS/wiki/UX)
 
@@ -67,5 +64,3 @@
   - [Links to community forums or chat channels](https://github.com/codeforpdx/PASS/wiki/Community%20and%20Support#links-to-community-forums-or-chat-channels)
 
 - ### [Legal and Licensing](https://github.com/codeforpdx/PASS/wiki/Legal%20and%20Licensing)
-
-- ### [References](https://github.com/codeforpdx/PASS/wiki/References)
