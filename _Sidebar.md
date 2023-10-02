@@ -26,10 +26,7 @@
 
   - [High-level architectural overview](https://github.com/codeforpdx/PASS/wiki/Architecture#high-level-architectural-overview)
   - [Feature Technical Documents](https://github.com/codeforpdx/PASS/wiki/Architecture#feature-technical-documents)
-  - [Description of key architectural components](https://github.com/codeforpdx/PASS/wiki/Architecture#description-of-key-architectural-components)
   - [Diagrams (system architecture, component diagrams)](https://github.com/codeforpdx/PASS/wiki/Architecture#diagrams-system-architecture-component-diagrams)
-  - [How different components interact](https://github.com/codeforpdx/PASS/wiki/Architecture#how-different-components-interact)
-  - [Data flow within the system](https://github.com/codeforpdx/PASS/wiki/Architecture#data-flow-within-the-system)
   - [Product tech stack](https://github.com/codeforpdx/PASS/wiki/Architecture#product-tech-stack)
 
 - ### [UX](https://github.com/codeforpdx/PASS/wiki/UX)

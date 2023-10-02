@@ -30,13 +30,7 @@ Interacting with a solid pod includes the following steps:
 
 ###  Feature Technical Documents
 
-###  Description of key architectural components
-
 ###  Diagrams (system architecture, component diagrams)
-
-###  How different components interact
-
-###  Data flow within the system
 
 ---
 
