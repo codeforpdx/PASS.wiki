@@ -8,7 +8,7 @@ replace me: trouble shooting case/solution for likely user issues
 
 Case: Issues with messaging/sharing/changing permissions for other user. Solution: username entered incorrectly, wrong provider selected
 
-scenario: 
+Case: Issues viewing messages. Solution: Use refresh button, sometimes they do not populate right away. Messages are not lost, still safely stored in Pod 
 
 - #### Developers
 
