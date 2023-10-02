@@ -7,9 +7,3 @@ Welcome to the PASS wiki! The single source of truth for all information regardi
 🚧UNDER CONSTRUCTION🚧
 
 [Top of page ⬆️](#)
-
-<!-- 
-https://github.com/Jared-Krajewski/pass_images/blob/main/PASSLogolightmode.png
-https://drive.google.com/uc?id=15neNF2Q7Qopxjx1pZZj47gxUjzhbRMIS  <- dark mode
-https://drive.google.com/uc?id=11rx17hsRDypoSdCwkSQ6jeDkQAfO2uDX  <- light mode
-https://github.com/Jared-Krajewski/pass_images/blob/main/PASSLogolightmode.png -->
