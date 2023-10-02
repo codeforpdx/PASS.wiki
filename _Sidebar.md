@@ -61,7 +61,6 @@
   - [Troubleshooting](https://github.com/codeforpdx/PASS/wiki/Troubleshooting#troubleshooting-1)
     - [Users](https://github.com/codeforpdx/PASS/wiki/Troubleshooting#users)
     - [Developers](https://github.com/codeforpdx/PASS/wiki/Troubleshooting#developers)
-  - [How to report bugs or issues](https://github.com/codeforpdx/PASS/wiki/Troubleshooting#how-to-report-bugs-or-issues)
   
 - ### [Community and Support](https://github.com/codeforpdx/PASS/wiki/Community%20and%20Support)
 
