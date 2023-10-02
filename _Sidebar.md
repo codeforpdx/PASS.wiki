@@ -3,11 +3,10 @@
 
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
-  - [Overview of the project](https://github.com/codeforpdx/PASS/wiki/Introduction#overview-of-the-project)
+  - [Overview of PASS](https://github.com/codeforpdx/PASS/wiki/Introduction#overview-of-pass)
   - [Glossary of terms(non technical)](https://github.com/codeforpdx/PASS/wiki/Introduction#glossary-of-terms(non-technical))
   - [Project goals and objectives](https://github.com/codeforpdx/PASS/wiki/Introduction#project-goals-and-objectives)
   - [Product explanation](https://github.com/codeforpdx/PASS/wiki/Introduction#product-explanation)
-  - [Brief history and context](https://github.com/codeforpdx/PASS/wiki/Introduction#brief-history-and-context)
   - [MVP outline](https://github.com/codeforpdx/PASS/wiki/Introduction#mvp-outline)
 
 - ### [Getting Started](https://github.com/codeforpdx/PASS/wiki/Getting%20Started)
