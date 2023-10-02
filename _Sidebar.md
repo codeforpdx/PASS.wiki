@@ -4,8 +4,8 @@
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
   - [Overview of PASS](https://github.com/codeforpdx/PASS/wiki/Introduction#overview-of-pass)
-  - [Glossary of terms(non technical)](https://github.com/codeforpdx/PASS/wiki/Introduction#glossary-of-terms(non-technical))
-  - [MVP outline](https://github.com/codeforpdx/PASS/wiki/Introduction#mvp-outline)
+  - [Glossary of terms (nontechnical)](https://github.com/codeforpdx/PASS/wiki/Introduction#glossary-of-terms-nontechnical)
+  - [MVP Features](https://github.com/codeforpdx/PASS/wiki/Introduction#mvp-features)
 
 - ### [Getting Started](https://github.com/codeforpdx/PASS/wiki/Getting%20Started)
 
