@@ -1,5 +1,5 @@
 
-# [PASS](https://github.com/codeforpdx/PASS/wiki)
+# [PASS Wiki Home](https://github.com/codeforpdx/PASS/wiki)
 
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
@@ -11,7 +11,6 @@
 
   - [Installation instructions](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#installation-instructions)
   - [Configuration steps](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#configuration-steps)
-  <!-- - [Quick start guide](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#quick-start-guide) -->
 
 - ### [API Documentation (Inrupt)](https://github.com/codeforpdx/PASS/wiki/API%20Documentation)
 
