@@ -1,5 +1,5 @@
 
-# [PASS Wiki Home](https://github.com/codeforpdx/PASS/wiki)
+# [PASS Wiki Home](https://github.com/codeforpdx/PASS/wiki) <picture> <source media="(prefers-color-scheme: dark)" srcset="https://drive.google.com/uc?id=15neNF2Q7Qopxjx1pZZj47gxUjzhbRMIS" width="25"> <source media="(prefers-color-scheme: light)" srcset="https://drive.google.com/uc?id=11rx17hsRDypoSdCwkSQ6jeDkQAfO2uDX" width="25"> <img alt="Shows a black logo in light color mode and a white one in dark color mode."> </picture>
 
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
