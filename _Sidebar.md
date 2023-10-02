@@ -49,20 +49,12 @@
   - [Understanding ACL Modes](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#understanding-acl-modes)
   - [Specifying Access Control](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#specifying-access-control)
   - [Additional SOLID Resources](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#additional-solid-resources)
-  - [Conclusion](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema#conclusion)
 
 - ### [Testing](https://github.com/codeforpdx/PASS/wiki/Testing)
 
   - [Unit testing](https://github.com/codeforpdx/PASS/wiki/Testing#unit-testing)
-  - [Test plans and strategies](https://github.com/codeforpdx/PASS/wiki/Testing#test-plans-and-strategies)
   - [Test cases and scenarios](https://github.com/codeforpdx/PASS/wiki/Testing#test-cases-and-scenarios)
-  - [Test data and expected results](https://github.com/codeforpdx/PASS/wiki/Testing#test-data-and-expected-results)
   - [Automated testing tools and scripts](https://github.com/codeforpdx/PASS/wiki/Testing#automated-testing-tools-and-scripts)
-
-- ### [Release Management](https://github.com/codeforpdx/PASS/wiki/Release%20Management)
-
-  - [Version history and release notes](https://github.com/codeforpdx/PASS/wiki/Release%20Management#version-history-and-release-notes)
-  - [Changelog format for each release](https://github.com/codeforpdx/PASS/wiki/Release%20Management#changelog-format-for-each-release)
 
 - ### [Troubleshooting](https://github.com/codeforpdx/PASS/wiki/Troubleshooting)
 
