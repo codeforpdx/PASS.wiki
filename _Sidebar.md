@@ -1,7 +1,7 @@
 
 # [PASS Wiki Home <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Jared-Krajewski/pass_images/blob/main/PASSLogodarkmode.png" width="25"> <source media="(prefers-color-scheme: light)" srcset="https://github.com/Jared-Krajewski/pass_images/blob/main/PASSLogolightmode.png" width="25"> <img alt="Shows a black logo in light color mode and a white one in dark color mode."> </picture> ](https://github.com/codeforpdx/PASS/wiki) 
 
-- ### [Introduction]
+- ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
   - <details closed ><summary> <a href ="https://github.com/codeforpdx/PASS/wiki/Introduction#overview-of-pass">Overview of PASS</summary>
     <summary><a href ="https://github.com/codeforpdx/PASS/wiki/Introduction#problem-statement">Problem Statement</summary>
