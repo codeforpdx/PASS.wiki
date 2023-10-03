@@ -20,7 +20,7 @@
   - [Installation instructions](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#installation-instructions)
   - [Configuration steps](https://github.com/codeforpdx/PASS/wiki/Getting%20Started#configuration-steps)
 
-- ### [API & Library Documentation](https://github.com/codeforpdx/PASS/wiki/API%20Documentation)
+- ### [API & Library Documentation](https://github.com/codeforpdx/PASS/wiki/API-&-Library-Documentation)
 
   - [APIs used by PASS](https://github.com/codeforpdx/PASS/wiki/API%20Documentation#detailed-documentation-of-any-apis-used-by-PASS)
   - [Authentication and authorization mechanisms](https://github.com/codeforpdx/PASS/wiki/API%20Documentation#authentication-and-authorization-mechanisms)
