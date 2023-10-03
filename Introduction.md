@@ -34,28 +34,28 @@ Case Managers, essential in assisting individuals facing housing insecurity, enc
 
 - #### Key Features:
 
- - **Pod System:** PASS introduces a unique pod system where both individuals (Clients) and nonprofit organizations (Organizations) have their secure data hubs. These pods serve as central places for document storage, communication, and data management.
+  - **Pod System:** PASS introduces a unique pod system where both individuals (Clients) and nonprofit organizations (Organizations) have their secure data hubs. These pods serve as central places for document storage, communication, and data management.
 
- - **Client-Centered Approach:** PASS places Clients at the forefront. Clients can create their pods, manage their data, and decide who can access their information, putting them in charge of their journey towards stable housing.
+  - **Client-Centered Approach:** PASS places Clients at the forefront. Clients can create their pods, manage their data, and decide who can access their information, putting them in charge of their journey towards stable housing.
 
- - **Organization Engagement:** Nonprofit Organizations can connect with Clients through their pods. They can provide services, upload documents, and offer assistance as Clients work towards securing housing.
+  - **Organization Engagement:** Nonprofit Organizations can connect with Clients through their pods. They can provide services, upload documents, and offer assistance as Clients work towards securing housing.
 
- - **Document Management:** PASS supports secure document upload, verification, and storage within the platform. Organizations can verify important documents, ensuring they are genuine and reliable.
+  - **Document Management:** PASS supports secure document upload, verification, and storage within the platform. Organizations can verify important documents, ensuring they are genuine and reliable.
 
 - #### Communication: 
->PASS features a messaging system, facilitating real-time communication between Clients and Organizations. This streamlines collaboration and information sharing.
+    >PASS features a messaging system, facilitating real-time communication between Clients and Organizations. This streamlines collaboration and information sharing.
 
- - **Notes and Case Management:** 
+  - **Notes and Case Management:** 
 Organizations can keep track of their interactions with Clients through notes. This ensures continuity of care and helps Case Managers stay informed about each Client's unique situation.
 
- - **Data Control:** 
+  - **Data Control:** 
 PASS empowers Clients by allowing them to grant or revoke access to their information. Fine-grained access control ensures their privacy and data security.
 
 - #### Beneficiaries:
 
- - **Clients:** PASS empowers individuals facing housing insecurity by giving them control over their data, providing access to crucial services, and offering a platform to connect with organizations for personalized support.
+  - **Clients:** PASS empowers individuals facing housing insecurity by giving them control over their data, providing access to crucial services, and offering a platform to connect with organizations for personalized support.
 
- - **Nonprofit Organizations:** Organizations benefit from streamlined data management, secure document handling, and improved communication with Clients. This enhances their ability to provide tailored assistance and support to those in need.
+  - **Nonprofit Organizations:** Organizations benefit from streamlined data management, secure document handling, and improved communication with Clients. This enhances their ability to provide tailored assistance and support to those in need.
 
 ___
 
