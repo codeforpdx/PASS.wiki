@@ -32,7 +32,7 @@ Case Managers, essential in assisting individuals facing housing insecurity, enc
  - #### **Objective:** 
   **PASS aims to empower individuals experiencing housing insecurity by giving them control over their information and fostering seamless interaction with nonprofit organizations to access essential services.**
 
-#### Key Features:
+- #### Key Features:
 
  - **Pod System:** PASS introduces a unique pod system where both individuals (Clients) and nonprofit organizations (Organizations) have their secure data hubs. These pods serve as central places for document storage, communication, and data management.
 
@@ -42,7 +42,7 @@ Case Managers, essential in assisting individuals facing housing insecurity, enc
 
  - **Document Management:** PASS supports secure document upload, verification, and storage within the platform. Organizations can verify important documents, ensuring they are genuine and reliable.
 
-#### Communication: 
+- #### Communication: 
 >PASS features a messaging system, facilitating real-time communication between Clients and Organizations. This streamlines collaboration and information sharing.
 
  - **Notes and Case Management:** 
@@ -51,7 +51,7 @@ Organizations can keep track of their interactions with Clients through notes. T
  - **Data Control:** 
 PASS empowers Clients by allowing them to grant or revoke access to their information. Fine-grained access control ensures their privacy and data security.
 
-#### Beneficiaries:
+- #### Beneficiaries:
 
  - **Clients:** PASS empowers individuals facing housing insecurity by giving them control over their data, providing access to crucial services, and offering a platform to connect with organizations for personalized support.
 
