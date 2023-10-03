@@ -1,16 +1,18 @@
 <a id="#"> </a>
 
+🚧THIS PAGE MAY BECOME MERGED WITH ARCHITECTURE OR DEVELOPMENT.
+PASS uses several open source API's and Libraries from Inrupt, Zxing, crypto-js, day js.
+
 ### APIs used by PASS
-
-PASS uses several open source API's from Inrupt, Zxing, crypto-js, day js, 
-
-___
 
 #### Inrupt Api's
 
 - [Inrupt Javascript Client Libraries](https://docs.inrupt.com/developer-tools/javascript/client-libraries/)
 - [Inrupt Access Requests & Grants](https://docs.inrupt.com/ess/latest/security/access-requests-grants/)
+  
 ___
+
+### Libraries used by PASS
 
 #### ZXing Barcode Scanner
 

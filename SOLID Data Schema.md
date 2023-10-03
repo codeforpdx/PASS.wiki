@@ -29,6 +29,7 @@ Access control for a resource in a Solid Pod is specified using an `.acl` file t
 
 ### Additional SOLID Resources
 
+- [Google Slide with SOLID TTL and ACL information (good for beginners)](https://docs.google.com/presentation/d/1eMMB0Wd6lWin4BJPK4Vv3xwqAqVyURhvRlD8oxNi-3s/edit?usp=sharing)
 - [Core vocabularies for Linked Data](https://github.com/solid/solidproject.org/wiki/Core-vocabularies-for-Linked-Data)
 - [SOLID interoperability panel agent registry](https://solid.github.io/data-interoperability-panel/specification/#access-authorization%E2%91%A0)
 - [W3C RDF triple language](https://www.w3.org/TR/turtle/)
