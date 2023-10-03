@@ -3,7 +3,15 @@
 
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
-  - [Overview of PASS](https://github.com/codeforpdx/PASS/wiki/Introduction#overview-of-pass)
+  - <details closed ><summary> <a href ="https://github.com/codeforpdx/PASS/wiki/Introduction#overview-of-pass">Overview of PASS</summary>
+    <summary><a href ="https://github.com/codeforpdx/PASS/wiki/Introduction#problem-statement">Problem Statement</summary>
+    <summary><a href ="Solution Statement](https://github.com/codeforpdx/PASS/wiki/Introduction#solution-statement">Solution Statement</summary>
+    <summary><a href ="Objective](https://github.com/codeforpdx/PASS/wiki/Introduction#objective)">Objective</summary>
+    <summary><a href ="Key Features](https://github.com/codeforpdx/PASS/wiki/Introduction#key-features)">Key-Features</summary>
+    <summary><a href ="Communication](https://github.com/codeforpdx/PASS/wiki/Introduction#communication)">Communication</summary>
+    <summary><a href ="Beneficiaries](https://github.com/codeforpdx/PASS/wiki/Introduction#beneficiaries)">Beneficiaries</summary>
+    </details>
+
   - [Glossary of terms (nontechnical)](https://github.com/codeforpdx/PASS/wiki/Introduction#glossary-of-terms-nontechnical)
   - [MVP Features](https://github.com/codeforpdx/PASS/wiki/Introduction#mvp-features)
 
