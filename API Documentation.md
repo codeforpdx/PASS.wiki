@@ -1,8 +1,8 @@
 <a id="#"> </a>
 
-### Detailed documentation of any APIs used by PASS
+### APIs used by PASS
 
-replace me: this section for documenting any PASS specific API's used in the project. this can include libraries and specific inrupt functionality.
+PASS uses several open source API's from Inrupt, Zxing, crypto-js, day js, 
 
 ___
 

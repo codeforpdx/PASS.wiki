@@ -43,7 +43,7 @@
 
 ### Contribution guidelines
 
-Contributions should be made via pull requests on the development tree. 
+Contributions should be made via pull requests off the development branch. 
 
 Here's an example of the full workflow:
 
@@ -65,9 +65,8 @@ Here's an example of the full workflow:
 ### Coding standards and style guides
 
    This project uses ESlint for linting and Prettier for code formatting. They are included as dependencies and will be installed while following the instructions of the readme. 
-   - To lint your changes with ESLint follow the instructions [here](./README.md#linting)
-   - To format your changes with Prettier follow the instructions [here](./README.md#formatting)
-
+   - To lint your changes with ESLint follow the instructions 🚧NEEDS NEW INSTRUCTIONS
+   - To format your changes with Prettier follow the instructions 🚧NEEDS NEW INSTRUCTIONS
    For VSCode users, there are extensions available on the VSCode marketplace for [ESlint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) and [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode).
 
 ### How to submit bug reports and feature requests
@@ -101,6 +100,8 @@ If you are new to GitHub and/or the team, feel free to make your first pull requ
   - Include screenshots whenever you’re building a frontend feature.
 
 ### PASS Terminal Commands 💻
+
+PASS uses JSdocs to document what functions within the app do.
 
 To generate the full React development documentation of the application locally, the following command can be ran:
 
@@ -198,10 +199,14 @@ To do so, you will need to edit the root `.env` file.
 ```shell
 npm run podserver
 ```
+  - You can change the port the server is listening on by using the `--port` or `-p` flags.
 
+```shell
+npm run podserver -- - p1234
+```
 ---
 
-3. In another shell, start PASS
+1. In another shell, start PASS
 
 ```shell
 npm run dev

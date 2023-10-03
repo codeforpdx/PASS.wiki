@@ -73,6 +73,8 @@ Interacting with a solid pod includes the following steps:
   - Used for project scaffolding
 - [Vitest](https://vitest.dev/)
   - Used for unit testing
+- [JSDom](https://github.com/jsdom/jsdom)
+  - Used for unit testing
 - [JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
   - Used as the primary coding language
 - [Node.js](https://nodejs.org/)
