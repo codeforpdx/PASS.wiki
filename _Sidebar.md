@@ -66,8 +66,9 @@
     - [Users](https://github.com/codeforpdx/PASS/wiki/Troubleshooting#users)
     - [Developers](https://github.com/codeforpdx/PASS/wiki/Troubleshooting#developers)
   
-- ### [Community and Support](https://github.com/codeforpdx/PASS/wiki/Community%20and%20Support)
+- ### [Resources](https://github.com/codeforpdx/PASS/wiki/Resources)
 
   - [Links to community forums or chat channels](https://github.com/codeforpdx/PASS/wiki/Community%20and%20Support#links-to-community-forums-or-chat-channels)
+  - [APIs and Libraries used by PASS](https://github.com/codeforpdx/PASS/wiki/Community%20and%20Support#APIs-and-Libraries-used-by-PASS)
 
 - ### [Legal and Licensing](https://github.com/codeforpdx/PASS/wiki/Legal%20and%20Licensing)
