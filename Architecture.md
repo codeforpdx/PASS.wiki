@@ -188,5 +188,3 @@ ___
 ___
 
 [Top of page ⬆️](#)
-
-[TOC 📖](https://github.com/codeforpdx/PASS/wiki/_Sidebar)
