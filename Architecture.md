@@ -189,4 +189,4 @@ ___
 
 [Top of page ⬆️](#)
 
-[TOC 📖](#_Sidebar.md)
+[TOC 📖](https://github.com/codeforpdx/PASS/wiki/_Sidebar)
