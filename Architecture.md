@@ -38,7 +38,7 @@ Interacting with a solid pod includes the following steps:
 
 ![tech stack](https://drive.google.com/uc?id=1Vkn9hGlSyv6Y9tY_R6SfEGoj5MJTGDDy)
 
-#### Front End:
+### Front End:
 - [React.js 18](https://react.dev/)
   - Used for JavaScript front-end library/framework
 - [React Paginate](https://www.npmjs.com/package/react-paginate)
