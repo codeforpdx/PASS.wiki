@@ -135,21 +135,21 @@ ___
  3. From here select the folder icon and view dropdowns to see content.
 ___
 - F. To view profile page:
-  1. Click profile icon on right of navbar.
-  2. Click profile button on dropdown.
-    - You will land on profile page with several options including "your sign up link"" where you can sign up another user for a pod. This sign up is normally sent in a link but the hyperlink exists in case they are unable to set up a pod themselves.  
-    - There is also a link for User webID: that will open your profile ACL card if clicked. 
-  3. A profile image can be chosen via chose image button that supports .gif, .png, .jpeg, .jpg, .webp formats with no size limit.
-    - once an image is added the button changes to "remove img", modal will pop up with cancel or ok.
-  4. Users can change name, nickname, and date of birth by clicking "edit" button in fields next to profile image. Cancel or update options are available once in editing view. 
-  5. Share documents folder button under profile image populates modal where you can share or unshare to an entered pod url (http://localhost:3000/testpod). the button becomes share or unshare based on selection or can be canceled by cancel button.
-  6. Add document button populates modal where you can select document type (bank statement, passport, drivers license or other), enter an expiration date, and a description of the file. 
-     - now chose file and upload.
-     - option for cancel will close the modal.
-     - If not date is set, the date by default will be set to “Not available” to indicate no date has been set.
-  7. To see file uploaded click preview file icon in files row.
-  8. To share a specific file click the share icon in the files row.
-  9. To delete a file click trash can icon in file row, modal will pop up with options for cancel and delete document. 
+ 1. Click profile icon on right of navbar.
+ 2. Click profile button on dropdown.
+  - You will land on profile page with several options including "your sign up link"" where you can sign up another user for a pod. This sign up is normally sent in a link but the hyperlink exists in case they are unable to set up a pod themselves.  
+  - There is also a link for User webID: that will open your profile ACL card if clicked. 
+ 3. A profile image can be chosen via chose image button that supports .gif, .png, .jpeg, .jpg, .webp formats with no size limit.
+  - once an image is added the button changes to "remove img", modal will pop up with cancel or ok.
+ 4. Users can change name, nickname, and date of birth by clicking "edit" button in fields next to profile image. Cancel or update options are available once in editing view. 
+ 5. Share documents folder button under profile image populates modal where you can share or unshare to an entered pod url (http://localhost:3000/testpod). the button becomes share or unshare based on selection or can be canceled by cancel button.
+ 6. Add document button populates modal where you can select document type (bank statement, passport, drivers license or other), enter an expiration date, and a description of the file. 
+  - now chose file and upload.
+  - option for cancel will close the modal.
+  - If not date is set, the date by default will be set to “Not available” to indicate no date has been set.
+ 7. To see file uploaded click preview file icon in files row.
+ 8. To share a specific file click the share icon in the files row.
+ 9. To delete a file click trash can icon in file row, modal will pop up with options for cancel and delete document. 
 ___
 - G. To add users to contacts: 
  1. Click on "contacts" in nav bar.
