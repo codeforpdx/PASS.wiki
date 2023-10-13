@@ -101,90 +101,85 @@ Interacting with a solid pod includes the following steps:
 
 ### User workflows
 
-Instructions as of April 10, 2023
+Instructions as of October 13th, 2023
 
-- A. With pass running: INSTRUCTIONS TO BE WRITTEN.
+- A. With pass running: [Get pass running locally](https://github.com/codeforpdx/pass/wiki/getting-started).
+ 1. Connect to localhost:5173 in the browser.
+   - option to scroll down go to request a demo(feature not live).
 ___
 - B. To login:
- 1. Find the “Login” button below “Getting Started with PASS” *
- 2. Login to Solid Pod by typing the user’s Username and Password on Solid’s Login form
-If user does not have a Solid account, create an account by clicking on the “Create an account” link below the login form
- 1. Click “Log In” on the login form
-* If a user had logged in previously on the same browser in an existing session, Solid will remember if you’ve previously logged in, so logging in from the same browser after logging out will immediately send user to PASS instead of Solid’s Login form
+ 1. On header in pod server url section (should be populated with default url http://localhost:3000), this can be changed to url of pod provider of choice (example: https://opencommons.net).
+ 2. Find the “Login” button on the right side of nav bar and click log in, if the pod url section was activated you can hit enter instead.
+ 3. Login to Solid Pod (via pod login interface) by typing the user’s Username and Password on Solid’s Login form.
+  - If user does not have a Solid account, an account can be created by clicking on the “Sign up” link below the login form.
+ 4. You must allow permissions in check boxes for PASS to have permission to communicate with your pod. Then Click “Log In” on the login form.
+* If a user had logged in previously on the same browser in an existing session, Solid will remember if you’ve previously logged in, so logging in from the same browser after logging out will immediately send user to PASS instead of Solid’s Login form.
 ___
 - C. To logout (of PASS):
- 1. See Important notice first***
- 2. Find the “Logout” button below “Getting Started with PASS”
- 3. Logout of PASS by clicking on the “Logout” button
-* Important notice: Steps 2 and 3 only logs users out of PASS. However, this does NOT log out of the user’s Pod from Solid apparently. To fully log out from PASS, users must also log out from their Solid Identify Provider (or IDP).
-** For developers, the IDP is opencommons.net. Logging out from the IDP can be achieved by using the link next to “WebID” (additional details will be provided in the next section, but ideally, you log out of the IDP first before logging out from the App). This seems to be a major UX issue for Inrupt, an issue that doesn’t seem to be resolved yet from Inrupt’s client libraries, see the following links for more details: Log out from IDP when logging out of App, If app is offline, shouldn't user be logged out of Pod?
-
-However, it might be due to the fact that it is a server side issue since it’s opencommons.net (the IDP) that’s providing PASS with its JWT tokens and authenticating them and can only be resolved there
+ 1. Find the profile icon on the right side of nav bar and click, drop down menu will populate.
+ 2. Logout of PASS by clicking on the “Logout” button at the bottom of drop down.
+  - Important notice: Steps 2 and 3 only logs users out of PASS. However, this does NOT log out of the user’s Pod from Solid apparently. To fully log out from PASS, users must also log out from their Solid Identify Provider (or IDP).
+  - For developers, the IDP is opencommons.net. Logging out from the IDP can be achieved by using the link next to “WebID” (additional details will be provided in the next section, but ideally, you log out of the IDP first before logging out from the App). This seems to be a major UX issue for Inrupt, an issue that doesn’t seem to be resolved yet from Inrupt’s client libraries, see the following links for more details: Log out from IDP when logging out of App, If app is offline, shouldn't user be logged out of Pod?
+  However, it might be due to the fact that it is a server side issue since it’s opencommons.net (the IDP) that’s providing PASS with its JWT tokens and authenticating them and can only be resolved there.
 ___
 - D. To logout (of Solid IDP, i.e. opencommons.net):
- 1. Click on the link next to “WebID” in the Login/Logout Section
- 2. Enter the new window or tab provided by the link
- 3. Click on the Login button location on the top right of the Solid Application
- 4. Click on the button that shows your Pod URL now located in the middle of the screen
- 5. Around the area where the Login button used to exist, hover over the icon next to the ? to display a drop down menu
- 6. From there, select “Log out”, this should log you out from the IDP, however, you could still access some features in PASS since it retains token information from IDP until the user logs out from there
+ 1. Click on the "User WebID" link in the profile section (icon on far right of nav bar).
+ 2. Enter the new window or tab provided by the link.
+ 3. Click on the profile icon in nav bar of the Solid pod browser application and a drop down will appear.
+ 4. Click on the logout button.
 ___
-- E. To check on your pod:
- 1. Click on the blue link next to “WebID” under the “Logout” button
- 2. Click on the “S” (Solid’s Logo)
- 3. Click on the “Folder” icon below the “S”
+- E. To view your pod in Solid pod browser:
+ 1. Click on the "User WebID" link in the profile section (icon on far right of nav bar).
+ 2. Enter the new window or tab provided by the link.”
+  - This link should look similar to https://yourNameHere.solidcommunity.net/ replacing yourNameHere with your account name and solidcommunity.net with your pod provider.
+ 3. From here select the folder icon and view dropdowns to see content.
 ___
-- F. To add users to a users list:
- 1. (Optional) Navigate to “Home” if you’re in “Forms” by clicking on “Home” link above “Log Out”
- 2. Search for the “Manage Users” section
- 3. Fill out the Pod URL of the user you wish to add in the form of <username>.opencommons.net (where <username> can be replaced with the other user’s Pod username, for example user123.opencommons.net)
- 4. Click on “Add User”
+- F. To view profile page:
+  1. Click profile icon on right of navbar.
+  2. Click profile button on dropdown.
+    - You will land on profile page with several options including "your sign up link"" where you can sign up another user for a pod. This sign up is normally sent in a link but the hyperlink exists in case they are unable to set up a pod themselves.  
+    - There is also a link for User webID: that will open your profile ACL card if clicked. 
+  3. A profile image can be chosen via chose image button that supports .gif, .png, .jpeg, .jpg, .webp formats with no size limit.
+    - once an image is added the button changes to "remove img", modal will pop up with cancel or ok.
+  4. Users can change name, nickname, and date of birth by clicking "edit" button in fields next to profile image. Cancel or update options are available once in editing view. 
+  5. Share documents folder button under profile image populates modal where you can share or unshare to an entered pod url (http://localhost:3000/testpod). the button becomes share or unshare based on selection or can be canceled by cancel button.
+  6. Add document button populates modal where you can select document type (bank statement, passport, drivers license or other), enter an expiration date, and a description of the file. 
+     - now chose file and upload.
+     - option for cancel will close the modal.
+     - If not date is set, the date by default will be set to “Not available” to indicate no date has been set.
+  7. To see file uploaded click preview file icon in files row.
+  8. To share a specific file click the share icon in the files row.
+  9. To delete a file click trash can icon in file row, modal will pop up with options for cancel and delete document. 
 ___
-- G. To select a user for cross pod interactions:
- 1. (Optional) Navigate to “Home” if you’re in “Forms” by clicking on “Home” link above “Log Out”
- 2. Navigate to “Forms” by clicking on the link next to “Home”
- 3. Perform cross pod interactions (See instructions K or L)
+- G. To add users to contacts: 
+ 1. Click on "contacts" in nav bar.
+ 2. Select "add contact" button.
+ 3. Fill out the contact form as well as Pod URL of the user you wish to add in the form of username.opencommons.net (where username can be replaced with the other user’s Pod username, for example user123.opencommons.net).
+ 4. Click on “Add Contact”.
+  - If no users are added page will "show no contacts found" message.
+  - If the user exists they will be added and a small message will populate on the bottom left of screen to show they were added.
+  - If the user does not exists a small message will populate on the bottom left of the screen saying that the user does not exist.
 ___
-- H. To upload a document onto your pod:
- 1. (optional) Navigate to “Forms” by clicking on “Forms” link above “Log Out” if you’re in “Home”
- 2. Search for the “Upload Document” section
- 3. Select the document type you wish to upload onto your pod by clicking on the dropdown menu next to “Select document type to upload:”, and clicking on the document you wish to upload *
- 4. (If applicable) Select an expiration date by clicking the “calendar” icon below the dropdown menu or type in the date by keyboard **
- 5. Type in a description for the document you wish to upload onto your pod
- 6. Select a file you wish to upload by clicking on the “Choose File” button (on Chrome or Safari) or “Browse…” button (on Firefox), this will prompt your browser’s default file browser
- 7. Select on the file you wish to upload from your browser
- 8. Finish the selection by clicking the Open button from the file browser (or hit the “Enter” key)
- 9. Click on “Upload file”
-
-*  For now, there are only three options: Bank Statement, Passport, and Driver’s License. These may change in the future.
-** If not date is set, the date by default will be set to “Not available” to indicate no date has been set
+- H. To remove users from contacts:
+ 1. Click garbage can icon under delete colum within the row of contact to be deleted.
+ 2. Modal will pop up with options for "cancel" or "delete contact".
 ___
-- I. To search for a document in your pod:
- 1. (optional) Navigate to “Forms” by clicking on “Forms” link above “Log Out” if you’re in “Home”
- 2. Search for the “Search Document” section
- 3. Select the document type you wish to search for in your pod by clicking on the dropdown menu next to “Select document type to search:”, and clicking on the document you wish to search for
- 4. Click on “Get Document” (link to document container url will appear below “Get Document” button)
+- I. To select a user for cross pod interactions:
+ 1. Navigate to "contacts" page.
+ 2. Select the user from list of added contacts, this will open their profile view with option to add document.
+ 3. process is otherwise the same as a self document upload.
 ___
-- J. To delete a document from your pod:
- 1. (optional) Navigate to “Forms” by clicking on “Forms” link above “Log Out” if you’re in “Home”
- 2. Search for the “Delete Document” section
- 3. Select the document type you wish to delete from your pod by clicking on the dropdown menu next to “Select document type to delete:”, and clicking on the document you wish to delete from your pod
- 4. Click on “Delete Document”
+- J. To use the messages feature(similar to email):
+1. Select the mail icon on right of nav bar.
+2. Click new message button.
+3. Fill out to section with recipients full pod url (http://localhost:3000/testpod) and other form fields.
+ - Option to cancel or submit.
+ - After sending a message the outbox tab can be selected to show the sent message.
+ - To see the message contents in detail (for inbox or outbox) click on the line containing it. (it will gray out after being read).
 ___
-- K. To set another user’s permission to a specific document in your Pod:
- 1. (optional) Navigate to “Forms” by clicking on “Forms” link above “Log Out” if you’re in “Home”
- 2. Search for the “Permission to Files” section
- 3. (optional) If user was not selected from “Users List”, type the other user’s Pod url you wish to give/revoke permission to in the form of: <username>.opencommons.net inside the input box (where <username> can be replaced with the other user’s Pod username, for example user123.opencommons.net)
- 4. Select the document type you wish give/revoke permissions to by clicking on the dropdown menu next to “Select document type:”, and clicking on the document you wish to set permissions for
- 5. To “Give” permission to other user, click on the circle to the left of “Give”, otherwise, to “revoke” permission, click on the circle to the left of “Revoke” and right of “Give”
- 6. Click on “Set Permission” button
-___
-- L. To search for another user’s document in their pod:
- 1. (optional) Navigate to “Forms” by clicking on “Forms” link above “Log Out” if you’re in “Home”
- 2. Search for the “Cross Pod Search” section
- 3. (optional) If user was not selected from “Users List”, type the other user’s Pod url you wish to search from in the form of: <username>.opencommons.net inside the input box (where <username> can be replaced with the other user’s Pod username, for example user123.opencommons.net)
- 4. Select the document type you wish to search in the other user’s Pod by clicking on the dropdown menu next to “Select document type to search:”, and clicking on the document you wish to search for
- 5. Click on “Search Pod” (link to document container url will appear below “Get Document” button)
-___
+- K. To reply to a message:
+1. Click reply button in inbox line of message.
+2. Form will pre populate with user and subject info with previous message contents, enter new msg contents and submit reply. 
+ - messages field has page navigation above the footer left arrow to go to earlier pages with a page count in the middle and an arrow to the right for later pages.
 
 [Top of page ⬆️](#)
