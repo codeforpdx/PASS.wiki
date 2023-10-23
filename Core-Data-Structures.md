@@ -5,9 +5,15 @@ Because of this focus, PASS spends less time thinking about SQL tables and joins
 ## Data Technologies and Concepts
 Linked data and ontologies are strongly related to [Graph Theory](https://medium.com/basecs/a-gentle-introduction-to-graph-theory-77969829ead8).
 ### RDF
-TODO
+[RDF](https://www.w3.org/RDF/) is a framework for modeling relational data (i.e. graphs). It seeks to describe the relationship between different things using _triples_. A triple is composed of a _subject_, _object_, and _predicate_. The subject and object are data points, things that exist in the world, and the predicate describes how they relate to each other.
+
+For example, a document describing an RDF graph could look like this: `person:sanji rel:likes person:nami`. That says, in english, "there exists a person, Sanji, who likes another person, Nami." Note, these are one-way relationships. This statement says nothing about Nami's feelings for Sanji. To do that, we would need to add another statement: `person:nami rel:apathetic_towards person:sanji`.
+
+PASS's primary data structure is an RDF graph.
+
 ### TTL
-TODO
+RDF is a logical framework. It doesn't prescribe any specific way to write the RDF graphs. Just like you can write a computer program in a variety of programming languages, you can represent RDF graphs in a variety of formats. In PASS, we primarily use [.ttl files](https://www.oxfordsemantic.tech/faqs/what-is-a-ttl-file#:~:text=TTL%20(pronounced%20'turtle'),representing%20information%20in%20the%20web%E2%80%9D.) to represent and serialize RDF graphs.
+
 ### OWL
 TODO
 
@@ -20,5 +26,8 @@ This is a list of the main ontologies PASS uses in its data. As the scope of PAS
 - [FOAF](http://xmlns.com/foaf/0.1/): An ontology designed for social networking
 ## PASS Document Structures
 ### Personal Profile
+TODO
 ### Documents
+TODO
 ### Contacts
+TODO
