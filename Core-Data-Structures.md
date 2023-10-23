@@ -4,9 +4,11 @@ Because of this focus, PASS spends less time thinking about SQL tables and joins
 ## Data Technologies and Concepts
 Linked data and ontologies are strongly related to [Graph Theory](https://medium.com/basecs/a-gentle-introduction-to-graph-theory-77969829ead8).
 ### RDF
+TODO
 ### TTL
+TODO
 ### OWL
-### Document Databases
+TODO
 
 ## Main Ontologies
 This is a list of the main ontologies PASS uses in its data. As the scope of PASS changes, so should this list.
