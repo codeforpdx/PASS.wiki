@@ -1,4 +1,4 @@
-# [PASS Wiki Home <picture> <source media="(prefers-color-scheme: dark)" srcset="/assets/images/PASSLogodarkmode.png" width="25"> <source media="(prefers-color-scheme: light)" srcset="/assets/images/PASSLogolightmode.png" width="25"> <img alt="PASS logo."> </picture> ](https://github.com/codeforpdx/PASS/wiki) 
+# [PASS Wiki Home <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/codeforpdx/PASS/wiki/assets/images/PASSLogodarkmode.png" width="25"> <source media="(prefers-color-scheme: light)" srcset="https://github.com/codeforpdx/PASS/wiki/assets/images/PASSLogolightmode.png" width="25"> <img alt="PASS logo."> </picture> ](https://github.com/codeforpdx/PASS/wiki) 
 
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
