@@ -9,8 +9,8 @@ Unit testing is a core part of the PASS development cycle. If you're not familia
 **NOTE**: A unit test checks a unit of _behavior_, not a unit of code. You want to focus on _what_ your program does, regardless of how it does it.
 
 PASS uses two main libraries for unit testing:
-- Vitest is our testing harness
-- React Testing Library is used to make testing React component behavior easier
+- [Vitest](https://vitest.dev/) is our testing harness
+- [React](https://testing-library.com/) Testing Library is used to make testing React component behavior easier
 
 ### Vitest
 Vitest is a newer testing framework in the javascript ecosystem. It uses ES modules natively, making it very easy to configure out of the box.
