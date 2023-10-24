@@ -57,8 +57,12 @@
 - ### [Testing](https://github.com/codeforpdx/PASS/wiki/Testing)
 
   - [Unit testing](https://github.com/codeforpdx/PASS/wiki/Testing#unit-testing)
-  - [Test cases and scenarios](https://github.com/codeforpdx/PASS/wiki/Testing#test-cases-and-scenarios)
-  - [Automated testing tools and scripts](https://github.com/codeforpdx/PASS/wiki/Testing#automated-testing-tools-and-scripts)
+  - [Getting Started](https://github.com/codeforpdx/PASS/wiki/Testing#getting-started)
+  - [Vitest](https://github.com/codeforpdx/PASS/wiki/Testing#vitest)
+  - [React Testing Library](https://github.com/codeforpdx/PASS/wiki/Testing#react-testing-library)
+  - [Writing Tests](https://github.com/codeforpdx/PASS/wiki/Testing#writing-tests)
+  - [Running Tests](https://github.com/codeforpdx/PASS/wiki/Testing#running-tests)
+  - [Test Coverage](https://github.com/codeforpdx/PASS/wiki/Testing#test-coverage)
 
 - ### [Troubleshooting](https://github.com/codeforpdx/PASS/wiki/Troubleshooting)
 
