@@ -3,6 +3,8 @@
 ## Unit Testing
 Unit testing is a core part of the PASS development cycle. If you're not familiar with unit testing, or you want to know more about how unit testing is used in PASS, you're in the right place.
 
+PASS requires tests to be included with every non-trivial PR, and we aim for 95% code coverage.
+
 ### Getting Started
  If you've never done unit testing or test-driven development before, we highly recommend dipping your toes in. Unit testing can seem strange at first, but learning how to unit test will make you a better developer, and will make your code more stable. There are tons of resources online that can help you get started. A good one is [this video by Fireship](https://www.youtube.com/watch?v=Jv2uxzhPFl4).
 
