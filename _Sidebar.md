@@ -1,5 +1,4 @@
-
-# [PASS Wiki Home <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Jared-Krajewski/pass_images/blob/main/PASSLogodarkmode.png" width="25"> <source media="(prefers-color-scheme: light)" srcset="https://github.com/Jared-Krajewski/pass_images/blob/main/PASSLogolightmode.png" width="25"> <img alt="PASS logo."> </picture> ](https://github.com/codeforpdx/PASS/wiki) 
+# [PASS Wiki Home <picture> <source media="(prefers-color-scheme: dark)" srcset="./assets/images/PASSLogodarkmode.png" width="25"> <source media="(prefers-color-scheme: light)" srcset="./assets/images/PASSLogolightmode.png" width="25"> <img alt="PASS logo."> </picture> ](https://github.com/codeforpdx/PASS/wiki) 
 
 - ### [Introduction](https://github.com/codeforpdx/PASS/wiki/Introduction)
 
@@ -57,12 +56,8 @@
 - ### [Testing](https://github.com/codeforpdx/PASS/wiki/Testing)
 
   - [Unit testing](https://github.com/codeforpdx/PASS/wiki/Testing#unit-testing)
-  - [Getting Started](https://github.com/codeforpdx/PASS/wiki/Testing#getting-started)
-  - [Vitest](https://github.com/codeforpdx/PASS/wiki/Testing#vitest)
-  - [React Testing Library](https://github.com/codeforpdx/PASS/wiki/Testing#react-testing-library)
-  - [Writing Tests](https://github.com/codeforpdx/PASS/wiki/Testing#writing-tests)
-  - [Running Tests](https://github.com/codeforpdx/PASS/wiki/Testing#running-tests)
-  - [Test Coverage](https://github.com/codeforpdx/PASS/wiki/Testing#test-coverage)
+  - [Test cases and scenarios](https://github.com/codeforpdx/PASS/wiki/Testing#test-cases-and-scenarios)
+  - [Automated testing tools and scripts](https://github.com/codeforpdx/PASS/wiki/Testing#automated-testing-tools-and-scripts)
 
 - ### [Troubleshooting](https://github.com/codeforpdx/PASS/wiki/Troubleshooting)
 
