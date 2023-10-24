@@ -30,4 +30,7 @@ You can run tests with the command `npm run test`. This will launch vitest in `w
 
 If you find that `npm run test` takes a bit too long, and you only want to run a few specific files, you can do `npx vitest path/to/my/file.js` to run just one. You can add wildcards to run multiple.
 
+### Test Coverage
+You can check the code coverage of your tests by running the command `npm run coverage`. You can read more about [code coverage here](https://v8.dev/blog/javascript-code-coverage). Note that 100% code coverage simply means that your tests hit every line of your code. It does not mean your code is free of bugs.
+
 [Top of page ⬆️](#)
