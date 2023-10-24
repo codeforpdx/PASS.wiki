@@ -130,7 +130,7 @@ To clear the documentation from /docs, you can simply run the following command:
 npm run docs:clear
 ```
 
-This will clear all, but /docs/README.md and /docs/ZXING_barcode.md from your branch.
+This will clear all, but /docs/README.md from your branch.
 
 ---
 
