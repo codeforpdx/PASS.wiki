@@ -28,7 +28,7 @@
   - [User workflows](https://github.com/codeforpdx/PASS/wiki/Architecture#user-workflows)
 
 - ### [UX](https://github.com/codeforpdx/PASS/wiki/UX)
-  - [Accessibility]()
+  - [Accessibility](https://github.com/codeforpdx/PASS/wiki/UX#accessibility-standards)
   - (To be composed by the UX team)
 
 - ### [Development](https://github.com/codeforpdx/PASS/wiki/Development)
