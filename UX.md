@@ -8,7 +8,7 @@
 
 PASS wants to make our application accessible to as many people in as many conditions as we possibly can. To meet this goal we target certain accessibility standards
 
-### Target Audience 
+### Target User 
 PASS targets a physically insecure user base. We are trying to service people who may not have a personal computer, or a laptop. People facing housing insecurity often prioritize holding onto their phone over everything else. However, due to their extreme situation, they may not have access to even that. As such, we want to make our app function for people whose only computer is the one provided to them by a public library.
 
 This leads to a variety of design challenges that are unique to the PASS application:
