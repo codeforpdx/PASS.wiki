@@ -12,13 +12,13 @@ PASS currently requires Node version 16 or higher and npm for our package manage
 2. Install node version 16:
 
    ```
-   nvm install 16
+   nvm install 18.19.0
    ```
 
 3. Use that node version:
 
    ```
-   nvm use 16
+   nvm use 18.19.0
    ```
 
 4. Check that Node and npm are set up:
@@ -30,7 +30,7 @@ PASS currently requires Node version 16 or higher and npm for our package manage
    npm -v
    ```
 
-   If either of those commands error, Node has not been installed correctly.
+   The node version should be 18.19.0 and the npm version should be 10.2.3. If they are not these versions, or if either of those commands cause an error, node has not been installed correctly.
 
 ### Clone Repository and Install Dependencies
 
