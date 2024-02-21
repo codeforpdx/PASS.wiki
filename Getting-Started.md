@@ -72,6 +72,8 @@ PASS can connect to any solid-spec compliant pod server. However, for testing, i
 
 This will launch the pod server. The server will begin listening on [http://localhost:3000](http://localhost:3000) and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
 
+![PASS Solid Server Opening Pod Set-up Screen](https://drive.usercontent.google.com/download?id=1yY7vtEVqMlz71nmzsFBbL9mHtDsClycO&export=view&authuser=0)
+
 3. Open a browser and navigate to [http://localhost:3000](http://localhost:3000). You should encounter a screen asking you to set up the server and create an account. Create your first account, and your server will be ready for development.
 
 Note: The `npm run podserver` command will launch a server that stores documents on your local file system. If you don't want to store documents and want all server data to be deleted on shutdown, you can run `npm run podserver:temp`
