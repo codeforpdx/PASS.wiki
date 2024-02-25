@@ -72,7 +72,7 @@ PASS can connect to any solid-spec compliant pod server. However, for testing, i
 
 This will launch the pod server. The server will begin listening on [http://localhost:3000](http://localhost:3000) and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
 
-![PASS Solid Server Opening Pod Set-up Screen](https://drive.usercontent.google.com/download?id=1yY7vtEVqMlz71nmzsFBbL9mHtDsClycO&export=view&authuser=0)
+![PASS Solid Server Opening Pod Set-up Screen](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/community-solid-server-welcom-screen.png)
 
 3. Open a browser and navigate to [http://localhost:3000](http://localhost:3000). You should encounter a screen asking you to set up the server and create an account. Create your first account, and your server will be ready for development.
 
