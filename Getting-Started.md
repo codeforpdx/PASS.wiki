@@ -2,14 +2,14 @@
 
 ### Prerequisites
 
-PASS currently requires Node version 16 or higher and npm for our package manager. We recommend using Node Version Manager (NVM) to install Node and npm. To proceed using NVM, perform the following:
+PASS currently requires Node version 18 or higher and npm for our package manager. We recommend using Node Version Manager (NVM) to install Node and npm. To proceed using NVM, perform the following:
 
 1. Download NVM for your system.
 
 * For Mac, Linux, and other POSIX users: https://github.com/nvm-sh/nvm
 * For Windows users: https://github.com/coreybutler/nvm-windows
 
-2. Install node version 16:
+2. Install node version 18:
 
    ```
    nvm install 18.19.0
