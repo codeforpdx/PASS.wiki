@@ -124,7 +124,7 @@ To ease development, the library `concurrently` has been included as part of our
     npm run start
   ```
 
-To start both PASS and the local Solid Server if you wish to not open separate terminal windows for running PASS and the local Solid server separately.
+To start both PASS and the local Solid Server if you wish to not open separate terminal windows for running PASS and the local Solid server separately as shown from the instructions in previous sections.
 
 <!-- ### Quick start guide -->
 
