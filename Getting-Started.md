@@ -91,7 +91,7 @@ Note: The `npm run podserver` command will launch a server that stores documents
 
 3. PASS should launch at [http://localhost:5173](http://localhost:5173). You can now visit that URL and sign into a pod hosted at the OIDC provider of your choice.
 
-![PASS Web Site Main Landing Page image](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/pass-landing-page-screen.png)
+![PASS Web Site Main Landing Page image](https://drive.usercontent.google.com/download?id=1mdBBG9SSiRPet3q81JWGYRzoFYRMKrFw&authuser=0)
 
 4. Click the `Login` button on the home page. You should be redirected to your local pod server if everything has been set up correctly.
 
