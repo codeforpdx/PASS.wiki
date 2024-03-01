@@ -74,9 +74,21 @@ This will launch the pod server. The server will begin listening on [http://loca
 
 Note: The `npm run podserver` command will launch a server that stores documents on your local file system. If you don't want to store documents and want all server data to be deleted on shutdown, you can run `npm run podserver:temp`.
 
-3. Open a browser and navigate to [http://localhost:3000](http://localhost:3000). You should encounter a screen asking you to set up the server and create an account. Create your first account, and your server will be ready for development.
+3. Open a browser and navigate to [http://localhost:3000](http://localhost:3000). You should get a "Community Solid Server" screen. In the "Getting started as a _user_." section, click on the "Sign up for an account," asking you to set up the server and create an account.
 
 ![PASS Solid Server Opening Pod Set-up Screen](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/community-solid-server-welcom-screen-small.png)
+
+4. You'll be taken to an "Create Account" screen. Create a new Podserver account by inputting an email, password and confirm password in those fields, and then click on the "Register" button at the bottom.
+
+5. You'll be takewn to another "Community Solid Server" page for "Your account." The email login you just registered should be in the "Email/password logins" section at the top.
+
+6. In the "Pods" section on that page, click the "Create pod" link.
+
+7. This will take you to another "Create account" page for the Podserver. Fill in the "Name" field with whatever name for the Pod you wish.
+
+8. Below that, click the radio button for "Use the WebID in the Pod and register it to your account," unless you're testing with an external WebID you already have, in which case, click the "Use an external WebID" radio button and input that external WebID in that field. Once that is all filled in, click the "Create pod" button at the bottom.
+
+9. You'll be take to a screen that has "Your new Pod" and "Your new WebID" and the URLs at which they're located. Note these down for use.
 
 ### Launching PASS
 
