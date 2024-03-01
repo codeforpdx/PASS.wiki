@@ -110,7 +110,7 @@ Note: The `npm run podserver` command will launch a server that stores documents
 
 3. PASS should launch at [http://localhost:5173](http://localhost:5173).
 
-![PASS Web Site Main Landing Page image](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/pass-landing-page-screen.png)
+<img src="https://drive.google.com/uc?id=1eIaxJj0X7q2iVLYBMyEjZSnJm87H_Yll" width="400" />
 
 4. Once you visit that url, click the `Login` button on the home page to your local Pod server to finish login, using the WebID you just authorized from above, click the "Remember this client" checkbox, and click the "Authorize" buton. if everything has been set up right, you should be logged into your local Pod server and logged into your local PASS page.
 
