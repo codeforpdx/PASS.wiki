@@ -58,19 +58,19 @@ The current version of PASS currently uses .env file to load environment variabl
    cp env.template .env
    ```
 
-### Launching a Development Podserver
+### Launching a Development Solid Server
 
-PASS can connect to any solid-spec compliant pod server. However, for testing, it's recommended that you run a server locally. PASS provides tools to make this easy to do.
+PASS can connect to any solid-spec compliant pod server. However, for testing, it's recommended that you run a server locally for development and testing. PASS provides tools to make this easy to do.
 
 1. Navigate to the project's root directory
 
-2. Launch the development podserver with:
+2. Launch the development server with:
    
    ```
    npm run podserver
    ``` 
 
-This will launch the pod server. The server will begin listening on [http://localhost:3000](http://localhost:3000) and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
+This will launch a local Solid server where you could create pods. The server will begin listening on [http://localhost:3000](http://localhost:3000) and will create a folder in the PASS project folder called `local_temp_server_files`. You can find all server and pod files there.
 
 Note: The `npm run podserver` command will launch a server that stores documents on your local file system. If you don't want to store documents and want all server data to be deleted on shutdown, you can run `npm run podserver:temp`.
 
@@ -115,6 +115,16 @@ Note: The `npm run podserver` command will launch a server that stores documents
 4. Once you visit that url, click the `Login` button on the home page to your local Pod server to finish login, using the WebID you just authorized from above, click the "Remember this client" checkbox, and click the "Authorize" buton. if everything has been set up right, you should be logged into your local Pod server and logged into your local PASS page.
 
    ![PASS Web Site When Logged In Screen](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/PASS-web-site-when-logged-in.png)
+
+### Launching PASS with Local Solid Server
+
+To ease development, the library `concurrently` has been included as part of our development environment. As such, you would only need to run:
+
+  ```
+    npm run start
+  ```
+
+To start both PASS and the local Solid Server if you wish to not open separate terminal windows for running PASS and the local Solid server separately.
 
 <!-- ### Quick start guide -->
 
