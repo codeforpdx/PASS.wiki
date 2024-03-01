@@ -30,7 +30,7 @@ PASS currently requires Node version 18.19.0 or higher and npm for our package m
    npm -v
    ```
 
-   The node version should be 18.19.0 and the npm version should be 10.2.3. If they are not these versions, or if either of those commands cause an error, node has not been installed correctly.
+The node version should be 18.19.0 and the npm version should be 10.2.3. If they are not these versions, or if either of those commands cause an error, node has not been installed correctly.
 
 ### Clone Repository and Install Dependencies
 
