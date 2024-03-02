@@ -76,7 +76,7 @@ Note: The `npm run podserver` command will launch a server that stores documents
 
 3. Open a browser and navigate to [http://localhost:3000](http://localhost:3000). You should get a "Community Solid Server" screen. In the "Getting started as a _user_." section, click on the "Sign up for an account," asking you to set up the server and create an account.
 
-![PASS Solid Server Podserver Create Account Screen](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/community-solid-server-welcom-screen-small.png)
+![PASS Solid Server Podserver Create Account Screen](https://drive.google.com/uc?id=10QuvIqa6fIwCkQFwWsXgvkdFCLpoPXzU)
 
 4. You'll be taken to an "Create Account" screen. Create a new Podserver account by inputting an email, password and confirm password in those fields, and then click on the "Register" button at the bottom.
 
