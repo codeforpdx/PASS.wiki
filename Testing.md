@@ -35,4 +35,14 @@ If you find that `npm run test` takes a bit too long, and you only want to run a
 ### Test Coverage
 You can check the code coverage of your tests by running the command `npm run coverage`. You can read more about [code coverage here](https://v8.dev/blog/javascript-code-coverage). Note that 100% code coverage simply means that your tests hit every line of your code. It does not mean your code is free of bugs.
 
+<img width="1172" alt="Screenshot 2024-03-02 at 10 11 33 AM" src="https://github.com/codeforpdx/PASS/assets/37914436/e33c24ff-c720-4ff3-b23e-22719ddb6503">
+
+We generate our reports using [v8](https://v8.dev/blog/javascript-code-coverage), which is provided by vitest. The report preesents 4 columns: 
+1. The percentage of statements in tested files that the tests hit
+2. The percentage of logical branches in tested files that the tests hit
+3. The percentage of functions
+4. A list of specific lines that weren't covered by tests
+
+We are working to raise all these numbers to 100%. Our only requirement for testing coverage at this time is that your PR does not cause test coverage to go down.
 [Top of page ⬆️](#)
+
