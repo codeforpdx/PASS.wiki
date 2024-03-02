@@ -12,6 +12,7 @@
       ```
      origin https://github.com/codeforpdx/PASS.git (fetch)
      origin https://github.com/codeforpdx/PASS.git (push)
+     ```
 
 1. Create a new branch to work on your feature (We recommend doing this via terminal). Branches should all be based off of `Development`:
     
