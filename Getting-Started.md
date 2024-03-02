@@ -96,7 +96,9 @@ Note: The `npm run podserver` command will launch a server that stores documents
 
 9. You'll be taken to a screen that has "Your new Pod" and "Your new WebID" and the URLs at which they're located. Note these down to use for your login to the PASS web site.
 
+     <img src="https://drive.google.com/uc?id=1-TC_z90N5356yoa2mLsTkAgQrNEAUHFO" width="400" />
 ![Solid Server New Pod and New WebID Screen](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/solid-server-new-pod-new-webid-screen.png)
+https://drive.google.com/file/d/1-TC_z90N5356yoa2mLsTkAgQrNEAUHFO/view?usp=sharing
 
 ### Launching PASS
 
