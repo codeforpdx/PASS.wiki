@@ -90,7 +90,7 @@ Note: The `npm run podserver` command will launch a server that stores documents
 
 7. This will take you to another "Create account" page for the Podserver. Fill in the "Name" field with whatever name for the Pod you wish.
 
-![Solid Server Pod Create Account WebID Screen](https://github.com/codeforpdx/PASS/blob/576-README.md-and-Wiki-Getting-Started-Update/wiki-assets/images/solid-server-pod-create-account-webid-screen.png)
+     <img src="https://drive.google.com/uc?id=1otbWBJgUmS0pJOeg-XNMPfCPa75uRK4v" width="400" />
 
 8. Below that, click the radio button for "Use the WebID in the Pod and register it to your account," unless you're testing with an external WebID you already have, in which case, click the "Use an external WebID" radio button and input that external WebID in that field. Once that is all filled in, click the "Create pod" button at the bottom.
 
