@@ -4,7 +4,7 @@
 * 2024-03-05
 
 ## Scribe
-* Jackson Morgan
+* Add your name here if you volunteer to take notes
 
 ## Attendance
 - Add your name here if you attended
