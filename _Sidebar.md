@@ -70,4 +70,7 @@
   - [Links to community forums or chat channels](https://github.com/codeforpdx/PASS/wiki/Resources#links-to-community-forums-or-chat-channels)
   - [APIs and Libraries used by PASS](https://github.com/codeforpdx/PASS/wiki/Resources#APIs-and-Libraries-used-by-PASS)
 
+- ### Meeting Notes
+  - [March 5, 2024](https://github.com/codeforpdx/PASS/wiki/Meeting-Notes-March-5,-2024)
+
 - ### [Legal and Licensing](https://github.com/codeforpdx/PASS/wiki/Legal%20and%20Licensing)
