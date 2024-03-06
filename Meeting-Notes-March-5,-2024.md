@@ -46,3 +46,20 @@
   - Jared: How to resolve comments in PRs (use as a guide to resolve things that need to be addressed in the codebase)
   - Faddah: How to assign issues/PRs
     - Tim: Self-assigning would do for our purposes
+- PASS Roadmap 2024 (https://hackmd.io/-0JaWreRTZ6NH6tuWnEuQQ?view)
+  - Part 1: Things that could be finished in the near feature
+    - Update document sharing
+    - Manage how we utilize user's webId and podUrls without exposing users too much
+    - Notifications for when certain actions are done, e.g. when a document is shared
+  - Part 2: Things that could be done within the year
+    - Revamp inbox/outbox system into a live chat like text message chain (related to notification system mentioned in Part 1)
+    - Include tracking feature
+    - Allow users to share contact lists like they do with documents
+    - Expand Civic profile to include most common fields from HMIS Data Ontology
+  - Stretch goals
+    - PDF generation
+- Project Direction
+  - Given the situation with the Solid specification, we can use Community Solid Server as a basis for our features
+    - Ka Hung: If it can build on CSS, think we can ship the feature
+  - De-emphasize the focus on case-workers, simply make an app that anyone can use for storing/sharing documents
+  - Faddah: location tracking could be a touchy topic especially with the homeless community
