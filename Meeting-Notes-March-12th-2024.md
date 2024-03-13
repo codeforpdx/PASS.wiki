@@ -51,7 +51,7 @@ Whether or not to make the system more "modular" — we've had suggestions for 
 Faddah asked questions about his current ticket — 
 
 Which is the file to edit for the SolidServer on this ticket? Tim: 
-[usecivicprofile.js](https://github.com/codeforpdx/PASS/blob/b6a1c0b78bcf058bbcad5213802616297555b4e0/src/hooks/useCivicProfile.js#L2)
+[PASS/src/hooks/useCivicProfile.js](https://github.com/codeforpdx/PASS/blob/b6a1c0b78bcf058bbcad5213802616297555b4e0/src/hooks/useCivicProfile.js#L2)
 That creates and edits the: `civic_profile.ttl`, for each client's Solid Pod Server
 
 Where to edit it for the front-end React.JS? Tim — HouseInfo.jsx
