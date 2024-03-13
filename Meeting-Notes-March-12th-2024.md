@@ -4,14 +4,13 @@
 * 2024-03-12
 
 ## Scribe
-- Add your name here if you take notes
-
-• Notes taken by Faddah
+- Faddah
 
 ## Attendance
 - Tim Standen
-
-• Faddah Wolf
+- Faddah Wolf
+- Laura Udelson
+- Andy Williams
 
 ## Agenda
 - Go over edits to roadmap and PR Standards document - Tim
@@ -34,9 +33,9 @@ Road Map is NOT meant to hold us to a timeline, but to show people
 
 Content unchanged. Added Topics for further discussion section.
 
-Client-side encryption — requested by many clients, but hard to do. If we encrypt client side, we can't do anything with the data on the server. Also — no client-side encryption in Solid, and hard to add on by ourselves.
+Client-side encryption — Requested by many clients, but hard to do. If we encrypt client side, we can't do anything with the data on the server. Also — no client-side encryption in Solid, and hard to add on by ourselves.
 
-Faddah — where does SolidServer live? GoogleCloud? AWS? DigitalOcean?
+Faddah — Where does SolidServer live? GoogleCloud? AWS? DigitalOcean?
 
 Tim's Answer — Everyone can make their own SolidServer — Federated Net Software
 
