@@ -8,6 +8,7 @@
 
 ## Attendance
 - Add your name here if you attend
+• Faddah Wolf
 
 ## Agenda
 - Go over edits to roadmap and PR Standards document - Tim
