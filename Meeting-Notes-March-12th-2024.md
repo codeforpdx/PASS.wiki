@@ -24,7 +24,7 @@ Tim — Went over his new edits to the [PR Process](https://hackmd.io/@P5aKMa1eQ
 
 [PR Process Draft from Tim](https://hackmd.io/@P5aKMa1eQI6dFtqScXAs_Q/HJPJAtzpp)
 
-Regarding questions about the status labels in GitHub Issues & PRs Faddah asked after last meeting — appears to be a bug. They created them for PRs, now showing up for both PRs AND issues. Could be a bug in how we did it in GitHub, or a bug in GItHub handled.
+Regarding questions about the status labels in GitHub Issues & PRs Faddah asked after last meeting — appears to be a bug. We created those labels for PRs, now showing up for both PRs AND issues. Could be a bug in how we did it in GitHub, or a bug in GItHub in how it handles the labels.
 
 Only three labels we're interested in for PR — Open, Draft & Completed/Closed
 
