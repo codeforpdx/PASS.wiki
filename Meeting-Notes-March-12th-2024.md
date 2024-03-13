@@ -13,6 +13,7 @@
 
 ## Agenda
 - Go over edits to roadmap and PR Standards document - Tim
+- Questions about tickets
 
 ## Notes
 - Scribe adds notes here
