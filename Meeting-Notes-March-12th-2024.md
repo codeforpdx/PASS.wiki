@@ -7,7 +7,7 @@
 - Add your name here if you take notes
 
 ## Attendance
-- Add your name here if you attend
+- Tim Standen
 
 • Faddah Wolf
 
