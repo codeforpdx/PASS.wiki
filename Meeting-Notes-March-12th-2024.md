@@ -23,13 +23,13 @@ Tim — Went over his new edits to the [PR Process](https://hackmd.io/@P5aKMa1eQ
 
 [PR Process Draft from Tim](https://hackmd.io/@P5aKMa1eQI6dFtqScXAs_Q/HJPJAtzpp)
 
-Regarding questions about the status labels in GitHub Issues & PRs Faddah asked after last meeting — appears to be a bug. We created those labels for PRs, now showing up for both PRs AND issues. Could be a bug in how we did it in GitHub, or a bug in GItHub in how it handles the labels.
+Regarding questions about the status labels in GitHub Issues & PRs Faddah asked after the last meeting — appears to be a bug. We created those labels for PRs, which now show up for both PRs AND issues. Could be a bug in how we did it in GitHub, or a bug in GitHub in how it handles the labels.
 
 Only three labels we're interested in for PR — Open, Draft & Completed/Closed
 
 [PASS Road Map by Tim](https://hackmd.io/@P5aKMa1eQI6dFtqScXAs_Q/HknEQyVaa)
 
-Road Map is NOT meant to hold us to a timeline, but to show people
+Road Map is NOT meant to hold us to a timeline but to show people where we want to go with the PASS app.
 
 Content unchanged. Added Topics for further discussion section.
 
@@ -41,11 +41,11 @@ Tim's Answer — Everyone can make their own SolidServer — Federated Net Soft
 
 We have one SolidServer on DigitalOcean now that's working well, but we haven't committed to anywhere
 
-Wilf suggested being able to do digital signatures on a document — Tim believes we'd have to re-design the app for this. We'd make it so no one ever sends out data/documents, ever. Instead, clients send each other **_messages_** and the client decided to respond to messages/requests or not. better security and access for client data/documents Solid has some access controls, but has no ability to tell us _why_ a document or data was requested, another reason for the digital signature documents to track them.
+Wilf suggested being able to do digital signatures on a document — Tim believes we'd have to re-design the app for this. We'd make it so no one ever sends out data/documents, ever. Instead, clients send each other **_messages_** and the client decides to respond to messages/requests or not. better security and access for client data/documents Solid has some access controls but cannot tell us _why_ a document or data was requested, another reason for the digital signature documents to track them.
 
 Tim added our comments from last week in Road Map about whether or not to have location tracking/gps in the app.
 
-Whether or not to make the system more "modular" — we've had suggestions for this. Tim currently doesn't have a vision for what modular "PASS" would look like. If you have suggestions for this, please post a them and let's discuss —
+Whether or not to make the system more "modular" — we've had suggestions for this. Tim currently doesn't have a vision for what modular "PASS" would look like. If you have suggestions for this, please post them and let's discuss them.
 
 Faddah asked questions about his current ticket — 
 
