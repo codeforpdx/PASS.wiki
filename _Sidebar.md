@@ -13,6 +13,7 @@
 
   - [Glossary of terms (nontechnical)](https://github.com/codeforpdx/PASS/wiki/Introduction#glossary-of-terms-nontechnical)
   - [MVP Features](https://github.com/codeforpdx/PASS/wiki/Introduction#mvp-features)
+  - [PASS Roadmap](https://github.com/codeforpdx/PASS/wiki/PASS-Roadmap-2024)
 
 - ### [Getting Started](https://github.com/codeforpdx/PASS/wiki/Getting%20Started)
 
