@@ -10,7 +10,7 @@
 - Add your name here if you attend
 
 ## Agenda
-- Add any items you'd wish to discuss - Add your name
+- Go over edits to roadmap and PR Standards document - Tim
 
 ## Notes
 - Scribe adds notes here
