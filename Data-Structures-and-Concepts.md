@@ -12,7 +12,7 @@ For example, a document describing an RDF graph could look like this: `person:sa
 RDF Graphs are PASS's primary data structures.
 
 ### TTL
-RDF is a logical framework. It doesn't prescribe any specific way to write the RDF graphs. Just like you can write a computer program in a variety of programming languages, you can represent RDF graphs in a variety of formats. In PASS, we primarily use [.ttl files](https://www.oxfordsemantic.tech/faqs/what-is-a-ttl-file#:~:text=TTL%20(pronounced%20'turtle'),representing%20information%20in%20the%20web%E2%80%9D.) to represent and serialize RDF graphs.
+RDF is a logical framework. It doesn't prescribe any specific way to write the RDF graphs. Just like you can represent a Javascript object in JSON, BSON, in-memory binary, or anything else, you can represent RDF graphs in a variety of formats. In PASS, we primarily use [.ttl files](https://www.oxfordsemantic.tech/faqs/what-is-a-ttl-file#:~:text=TTL%20(pronounced%20'turtle'),representing%20information%20in%20the%20web%E2%80%9D.) to represent and serialize RDF graphs.
 
 ### OWL
 [OWL](https://www.w3.org/TR/owl2-overview/) is a language that allows you to draw logical conclusions about RDF data found on the World Wide Web. Although we don't (currently) use OWL in PASS, it's a powerful feature of the data model.
