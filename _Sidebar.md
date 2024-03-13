@@ -39,6 +39,7 @@
   - [How to submit bug reports and feature requests](https://github.com/codeforpdx/PASS/wiki/Development#how-to-submit-bug-reports-and-feature-requests)
   - [How to create a pull request](https://github.com/codeforpdx/PASS/wiki/Development#how-to-create-a-pull-request)
   - [Continuous integration and testing procedures](https://github.com/codeforpdx/PASS/wiki/Development#continuous-integration-and-testing-procedures)
+  - [PR Standards](https://github.com/codeforpdx/PASS/wiki/PASS-PR-Standards)
 
 - ### [SOLID Data Schema](https://github.com/codeforpdx/PASS/wiki/SOLID%20Data%20Schema)
 
