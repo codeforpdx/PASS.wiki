@@ -10,7 +10,9 @@
 - Add your name if you attend
 
 ## Agenda
-- Add any agenda items - name of owner of agenda item
+- Missing Direction - Flo & Hugh
+- PASS Next Steps - Flo & Hugh
+- UX Department & Design - Flo & Hugh
 
 ## Notes
 - Scribe adds notes here
