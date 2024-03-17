@@ -22,7 +22,7 @@ Get document sharing working smoothly
 
 ## Work - Part 2
 Improve communication with contacts, and extend our structured data support
-1. Revamp messages to be a live chat like a text message chain. Currently it looks like an email inbox, and you must refresh. This is annoying to do on desktop, and prohibitively difficult on mobile. The live chat can be enabled with the [solid notifications protocol](https://solid.github.io/notifications/protocol).
+1. Revamp messages to be a live chat like a text message chain. Currently it looks like an email inbox, and you must refresh. This is annoying to do on desktop, and difficult on mobile. The live chat can be enabled with the [solid notifications protocol](https://solid.github.io/notifications/protocol).
 2. Extend the Civic Profile to include tracking of current location, past locations, current mailing address, and past address. The current location can be anything (what 3 words, GPS coordinates, cross street). The mailing address should be a legal address.
 3. Allow the user to share the civic profile with contacts like they do documents.
 4. Expand the civic profile to include the most common data fields from the HMIS Data Ontology.
