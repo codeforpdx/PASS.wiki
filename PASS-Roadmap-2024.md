@@ -64,12 +64,11 @@ The purpose of all these changes is to focus PASS on a core feature set that its
 
 ---
 ## Topics for Further Discussion
-This section is for subjects that have been brought up in meetings, and should be investigated further. However, it's unclear at this time how we should act on them
+This section is for subjects that were brought up by members during roadmap planning, but have not been included in the current roadmap. Each topic had its own reasons why they were not included, but most of these topics either seemed to require too much work to be implemented by the PASS team within one year, or because it was not clear how the features would interact with the other features in the roadmap. Anyone is welcome to take up any of these features and draft a plan on how to approach them, if they think the feature can be reasonably completed by the PASS team within one year. Following a presentation, the PASS team can then decide whether to include this in the roadmap.
 
 ### Client Side Encryption
 Currently, PASS does not implement any encryption systems. We expect the server to implement all required security measures.
-#### Tim's thoughts
-Client-side encryption has a few advantages:
+There are many advantages to Client-side encryption:
 1. The user will no longer have to trust that the server is securing their data properly. 
 2. The data will be more resistant to government surveillance
 3. If the server is hacked, the user's data isn't compromised
@@ -79,22 +78,23 @@ However, it has tradeoffs:
 2. It limits what actions the server can perform on the data. E.G. we can no longer run a server-side SparQL queries, as the data is illegible to the server. We would be limiting most interesting behavior to client-only.
 3. It doesn't hide ALL information from the server. In spite of point 2, the server will still be aware of the size of the person's data, the general partitioning of it, who is accessing the data, and how often they are accessing the data. Even this metadata may be important, so the user must still put some trust in the server.
 4. There is not currently a standard key or credentials management system in Solid. PASS would need to roll its own and get all interoperating groups on board. Since we are a group of volunteers with relatively little experience in security, this will be a tough sell.
-5. The user must remember 2 passwords now: the password to their Solid Server account/webId, and their decryption password. These passwords may be the same in many cases. However, if a pod is linked to several different solid webIds, there may be many passwords to remember.
+5. The user must remember 2 passwords now: the password to their Solid Server account/webId, and their decryption password. These passwords may be the same in many cases. However, if a pod is linked to several different solid webIds, there may be multiple passwords to remember.
 6. It is much more difficult (perhaps impossible) to recover lost accounts. As long as data is encrypted server-side, if the user forgets their password, they can call up the server administrator and persuade the admin to reset their password for them. If the data is client-side encrypted, this password reset won't give them access to their data again. The data is effectively lost.
+7. It is unclear how a person should share an encrypted document.
 
-It also doesn't solve most security problems faced by Solid Pods. The greatest security vulnerability in Solid does not come from a compromised web server, but from a compromised client app. It is easy for a hacker or scammer to put up an impostor client app or hack a widely used one. This is a problem with our open source project. A hacker could simply fork the repo and publish their own false version of PASS. The user wouldn't be able to tell the difference without a careful inspection of the client. Since the data is decrypted client side, the hacker will have full access to it in spite of our security measures. And, since client apps can be updated at any time without the user's knowledge, it is impossible for a user to assess if an app is compromised. Even if they do a full code audit, the app maker can deploy a change immediately after the audit and invalidate it.
-
-Solid has a complicated trust model. Not only must the user trust their pod provider with their data, they must also trust all the solid client apps with their data. Oddly, in this structure, the pod provider is probably the most trustworthy member of this system. The pod provider may be a personal acquaintance of the user, or the user themselves. The user may be using dozens of client apps, however. It is hard to see how all these apps can be trusted.
+It also doesn't solve all the security problems faced by Solid Pods. Solid systems are vulnerable to compromised client apps. It is easy for a hacker or scammer to put up an impostor client app or hack a widely used one. This is a problem with our open source project. A hacker could simply fork the repo and publish their own false version of PASS. The user wouldn't be able to tell the difference without a careful inspection of the client. Since the data is decrypted client side, the hacker will have full access to it in spite of our security measures. And, since client apps can be updated at any time without the user's knowledge, it is difficult for a user to assess if an app is compromised. Even if the user does a full code audit, the app maker can deploy a change immediately after the audit and invalidate it.
 
 Some possible approaches:
 - Implement a client side encryption mechanism like [double ratchet](https://signal.org/docs/specifications/doubleratchet/), but make it optional and only for advanced users. This will mitigate some of the more difficult userland problems with client side encryption like 5 and 6. Don't worry about interoperability for now.
 - Implement a server-side encryption module for community solid server. This is more immediately useful to anyone using CSS, which makes it more likely someone will notice flaws in it, and fix them. It will also have impact outside our app. And it will weaken one attack vector for hackers without making solid apps more difficult to write.
 - Talk to other solid app creators about their key sharing systems.
 
-### "Sharing Space" and Document Provenance
-Wilf: The fed is interested in setting up document provenance systems. I.E. putting information on a digital document so that you can later tell where it came from. This can be done using public key encryption and signing. If we generate "sharing copies" of data to send to other users, we may be able to apply for research grants from the federal groups interested in this.
+A proposal will need to creatively balance these trade-offs and benefits.
 
-Tim: This is an interesting idea, and IMO is a better approach to security than the client-side encryption system. We can achieve this if we fully re-architect our app like this:
+### "Sharing Space" and Document Provenance
+Some federal offices seem interested in setting up document provenance systems. I.E. putting information on a digital document so that you can later tell where it came from. This can be done using public key encryption and signing. If we generate "sharing copies" of data to send to other users, we may be able to apply for research grants from the federal groups interested in this.
+
+This is an interesting idea, and may be able to provide better data security than what is currently provided by solid. However, it probably requires fully re-architecting the app. Something like this is plausible:
 1. The user has a private pod. The user may access and upload to the pod, but no one else can. No data from this pod is ever directly shared.
 2. Inside that private pod is a list of all the user's contacts
 3. There are 2 public portions of the pod:
@@ -105,13 +105,20 @@ Tim: This is an interesting idea, and IMO is a better approach to security than 
 7. Upon finalizing the content of the response, the pod server adds signature and provenance information to it. The source data is never shared. Only the copy generated by the query result.
 9. The pod server itself provides an app that allows users to manage these access requests and data. It does not allow other apps to manage access requests.
 
-This would also allow a system that's more compliant with government data access regulations. I read [this study](https://www.mdpi.com/2078-2489/14/2/114) which argues that Solid is not GDPR compliant, mostly because its data access request system is quite weak. An architecture like described above would allow us to use Solid for our own compliant access request system.
+This would also allow a system that's more compliant with government data access regulations. [A recent study](https://www.mdpi.com/2078-2489/14/2/114) argues that Solid is not GDPR compliant, in large part because its data access request system is quite weak. An architecture like above would allow us to use Solid for our own compliant access request system.
 This also helps with a critique we've received from some case managers. They only want to see the minimum amount of data necessary to do their job. Seeing extra data puts them at risk of being in violation of data access regulation. A query system gives them strong control over exactly what data they're seeing.
 
-### Location Tracking
-Faddah: Location tracking, and anything that can be perceived as such, will be a touchy subject for the homeless community. Many fear that their location will get into the hands of law enforcement or other groups that are trying to harm them.
+However, this approach seems incompatible with many of the current features of PASS. Document sharing, for example, would need to be fully retooled as a request for a certain type of document. It would also require researching alternative access control systems to what is provided by SoLiD out of the box, and probably implement something ourselves. A proposal here would require a description of what an access request looks like, how the system should determine whether an access request is valid, and how the system should present the request to the user.
 
-Tim: This is a good point, and something we should definitely keep in mind when designing the address features. Something in general that we want to emphasize in PASS is "we aren't tracking this data. The data is yours and you may share it with who you like." This will be the same for a location feature. If we build PASS properly, it will simply be a way for you to share your location with people you want to. How can we emphasize this in the design? If we can't effectively communicate that the data is not being tracked, we may need to consider removing the feature.
+### Location Tracking
+A current item in the roadmap includes a location recording and sharing feature. Location tracking, and anything that can be perceived as such, will be a touchy subject for the homeless community. Many fear that their location will get into the hands of law enforcement or other groups that are trying to harm them.
+
+The system described in the roadmap is intended to behave as a location sharing system, like sending your GPS location to a friend in a text message, or enabling location sharing in SnapChat. However, the feature described in the roadmap would make a person's most recently recorded location visible to:
+- The user
+- Anyone the user is sharing their location with
+- The server administrator
+
+Alternative ways to balance the concerns of location privacy vs location sharing are welcome.
 
 ### Community Pods
 
