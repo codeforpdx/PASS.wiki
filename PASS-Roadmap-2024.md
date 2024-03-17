@@ -134,5 +134,6 @@ Tim: In theory that could be useful, but it's not 100% clear to me what that wou
 This could be similar to what [SolidOS](https://github.com/SolidOS/solidos) is trying to do.
 And the [solid data modules project](https://github.com/solid-contrib/data-modules) is working to make common, shareable data formats to boost interoperability.
 
+
 [^1]: For an example of such a system, look at [ArkCase](https://www.arkcase.com/). **NOTE**: ArkCase is not used by any group in Oregon that we are looking at interacting with. It is provided as an illustration of the complexity of the systems that _are_ used in Oregon, most of which are inaccessible to us. Attempting to interoperate with it will not bear fruit. 
 
