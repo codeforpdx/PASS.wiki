@@ -106,9 +106,9 @@ This is an interesting idea, and may be able to provide better data security tha
 9. The pod server itself provides an app that allows users to manage these access requests and data. It does not allow other apps to manage access requests.
 
 This would also allow a system that's more compliant with government data access regulations. [A recent study](https://www.mdpi.com/2078-2489/14/2/114) argues that Solid is not GDPR compliant, in large part because its data access request system is quite weak. An architecture like above would allow us to use Solid for our own compliant access request system.
-This also helps with a critique we've received from some case managers. They only want to see the minimum amount of data necessary to do their job. Seeing extra data puts them at risk of being in violation of data access regulation. A query system gives them strong control over exactly what data they're seeing.
+This also helps with a critique we've received from some case managers. Often, they only want to see the minimum amount of information necessary to do their job. If they see extra information, they risk violating data access regulations. A query system gives them strong control over exactly what data they're seeing.
 
-However, this approach seems incompatible with many of the current features of PASS. Document sharing, for example, would need to be fully retooled as a request for a certain type of document. It would also require researching alternative access control systems to what is provided by SoLiD out of the box, and probably implement something ourselves. A proposal here would require a description of what an access request looks like, how the system should determine whether an access request is valid, and how the system should present the request to the user.
+However, this approach seems incompatible with many of the current features of PASS. Document sharing, for example, would need to be fully retooled as a request for a certain type of document. It would also require researching alternative access control systems to what is provided by SoLiD out of the box, and probably implement something ourselves. A proposal here would require a description of what an access request looks like, how the system should determine whether an access request is valid, and how the system should present the request to the user. [Access Control Policies](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/manage-acp/) may be a good place to start for this.
 
 ### Location Tracking
 A current item in the roadmap includes a location recording and sharing feature. Location tracking, and anything that can be perceived as such, will be a touchy subject for the homeless community. Many fear that their location will get into the hands of law enforcement or other groups that are trying to harm them.
@@ -130,7 +130,7 @@ Tim: This is a cool idea and something worth exploring. Could make a good subjec
 
 Wilf + Kahung: There are currently a lot of features in PASS. Is it possible to break them up into separate, individual, systems?
 
-Tim: In theory that could be useful, but it's not 100% clear to me what that would look like. IME apps generally can't limit themselves to doing ["just one thing."](https://danluu.com/cli-complexity/) They generally need a combo of 3-4 related things to do anything interesting.
+Tim: In theory that could be useful, but it's not 100% clear to me what that would look like. IME apps have a hard time limiting themselves to doing ["just one thing."](https://danluu.com/cli-complexity/) They generally need a combo of 3-4 related things to do anything interesting.
 This could be similar to what [SolidOS](https://github.com/SolidOS/solidos) is trying to do.
 And the [solid data modules project](https://github.com/solid-contrib/data-modules) is working to make common, shareable data formats to boost interoperability.
 
