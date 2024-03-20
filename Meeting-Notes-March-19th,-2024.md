@@ -8,6 +8,7 @@
 
 ## Attendance
 - Add your name if you attend
+Joshua Cornett
 
 ## Agenda
 - Missing Direction - Flo & Hugh
