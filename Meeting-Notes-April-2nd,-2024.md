@@ -1,15 +1,24 @@
 # PASS Developers Meeting
 
 ## Meeting Date
-* Date of meeting
+* 4/2/24
 
 ## Scribe
-- Add name here if you scribe
+- Ian O'Gorman
 
 ## Attendance
-- Add your name if you attend
+- Tim Standen
+- Ian O'Gorman
+- Dion Satcher
+- Faddah
+- Andy Williams
+- Jared Krajewski
+- Joshua Cornett
+- Robert Drummey
 
 ## Agenda
-- Add any agenda items you have - (add your name if you own the agenda item)
+- Review PRs
 
 ## Notes
+- #604 👍 ready to merge
+- #533 Andy having issues with one test
