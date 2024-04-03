@@ -25,3 +25,10 @@
 - #533 basic information form - Andy having issues with one test, currently failing `BassicInfo.test.jsx`
    - resolution: need a `<Form />` element since `<FormSection />` has not onSubmit since `<FormSection />` is really just formatting
    - Probably should rename `<FormSection />` to better describe what it does
+
+- talked about a potential conversion to Typescript
+   - some interested volunteers
+   - need an incremental approach
+
+- Josh had some questions about functional testing for issue #573 - sharing modal update
+   - Ka Hung pointed Josh toward local `local_temp_server_files` for checking local ACLs
