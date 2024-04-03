@@ -1,7 +1,7 @@
 # PASS Developers Meeting
 
 ## Meeting Date
-* 4/2/24
+* April, 2nd 2024
 
 ## Scribe
 - Ian O'Gorman
@@ -15,10 +15,11 @@
 - Jared Krajewski
 - Joshua Cornett
 - Robert Drummey
+- Ka Hung Lee
 
 ## Agenda
 - Review PRs
 
 ## Notes
-- #604 👍 ready to merge
-- #533 Andy having issues with one test
+- #604 remove project tagging github action - 👍 ready to merge
+- #533 basic information form - Andy having issues with one test, currently failing `BassicInfo.test.jsx`
