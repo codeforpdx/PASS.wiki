@@ -79,5 +79,6 @@
   - [March 26, 2024](https://github.com/codeforpdx/PASS/wiki/Meeting-Notes-March-26th,-2024)
   - [April 2, 2024](https://github.com/codeforpdx/PASS/wiki/Meeting-Notes-April-2nd,-2024)
   - [April 9, 2024](https://github.com/codeforpdx/PASS/wiki/Meeting-Notes-April-9th,-2024)
+  - [April 23, 2024](https://github.com/codeforpdx/PASS/wiki/April-23,-2024)
 
 - ### [Legal and Licensing](https://github.com/codeforpdx/PASS/wiki/Legal%20and%20Licensing)
