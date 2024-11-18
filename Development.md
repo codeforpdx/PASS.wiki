@@ -203,7 +203,7 @@ npm run podserver
   - You can change the port the server is listening on by using the `--port` or `-p` flags.
 
 ```shell
-npm run podserver -- - p1234
+npm run podserver -- -p 1234
 ```
 ---
 
