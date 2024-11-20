@@ -191,11 +191,15 @@ From here you can access Solid servers online.
 - #### Running with a local server ⚙️
 
 PASS includes some dev tools that allow you to run a SOLID pod on your local machine for testing instead of an online provider.
-To do so, you will need to edit the root `.env` file.
+To do so, you will need to edit the root `.env` file. If you don't have an existing .env in your project you can create one and copy over the pre-made example in `env.template` by running:
 
-1. Set the `VITE_SOLID_IDENTITY_PROVIDER_DEV` to `localhost:3000` (or where ever else you wish to host the server). You can find a pre made example in `env_templates/dev.env`.
+```
+cp env.template .env
+```
 
-2. Start the SOLID server in a shell window
+You can set the `VITE_SOLID_IDENTITY_PROVIDER` variable to `localhost:3000` (or where ever else you wish to host the server).
+
+1. Start the SOLID server in a shell window
 
 ```shell
 npm run podserver
@@ -207,7 +211,7 @@ npm run podserver -- -p 1234
 ```
 ---
 
-1. In another shell, start PASS
+2. In another shell, start PASS
 
 ```shell
 npm run dev
