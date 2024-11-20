@@ -1,5 +1,3 @@
-<a id="#"> </a>
-
 ### Setting up a development environment
 
 1. Clone repo to the local environment in your IDE of choice. If you are new to Git/GitHub, check out [this article](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github) for a broad overview.
@@ -218,6 +216,8 @@ npm run dev
 ```
 
 You should now have a PASS application running at `localhost:5173`, which logs into a server located at `localhost:3000`
+
+3. Optionally, you can run `npm run start` which will run both `podserver` and `dev` commands concurrently and eliminates the need for two terminal windows.
 
 - #### Customizing the local server
 
